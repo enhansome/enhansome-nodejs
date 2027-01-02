@@ -126,502 +126,502 @@
 
 * [Website](https://nodejs.org)
 * [Documentation](https://nodejs.org/dist/latest/docs/api/)
-* [Repository](https://github.com/nodejs/node) ⭐ 123,816 | 🐛 1,298 | 🌐 JavaScript | 📅 2026-12-02
+* [Repository](https://github.com/nodejs/node) ⭐ 122,901 | 🐛 1,353 | 🌐 JavaScript | 📅 2027-01-02
 
 ## Packages
 
 ### Mad science
 
-* [xlsx](https://github.com/SheetJS/sheetjs) ⭐ 36,338 | 🐛 133 | 📅 2024-04-18 - Pure JS Excel spreadsheet reader and writer.
-* [webtorrent](https://github.com/webtorrent/webtorrent) ⭐ 31,487 | 🐛 90 | 🌐 JavaScript | 📅 2026-12-02 - Streaming torrent client for Node.js and the browser.
-* [Brain.js](https://github.com/BrainJS/brain.js) ⭐ 14,859 | 🐛 90 | 🌐 TypeScript | 📅 2024-09-26 - Machine-learning framework.
-* [Cytoscape.js](https://github.com/cytoscape/cytoscape.js) ⭐ 11,321 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-10 - Graph theory (a.k.a. network) modeling and analysis.
-* [PDFKit](https://github.com/foliojs/pdfkit) ⭐ 10,740 | 🐛 301 | 🌐 JavaScript | 📅 2026-12-02 - PDF generation library.
-* [turf](https://github.com/Turfjs/turf) ⭐ 10,562 | 🐛 318 | 🌐 TypeScript | 📅 2026-12-02 - Modular geospatial processing and analysis engine.
-* [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) ⭐ 8,407 | 🐛 349 | 🌐 JavaScript | 📅 2026-12-02 - Pure JavaScript implementation of Git.
-* [NodeOS](https://github.com/NodeOS/NodeOS) ⭐ 7,345 | 🐛 163 | 🌐 Shell | 📅 2023-03-07 - The first operating system powered by npm.
-* [peerflix](https://github.com/mafintosh/peerflix) ⭐ 6,270 | 🐛 140 | 🌐 JavaScript | 📅 2022-06-19 - Streaming torrent client.
-* [BitcoinJS](https://github.com/bitcoinjs/bitcoinjs-lib) ⭐ 6,004 | 🐛 59 | 🌐 JavaScript | 📅 2026-10-26 - Clean, readable, proven Bitcoin library.
-* [Bitcore](https://github.com/bitpay/bitcore) ⭐ 4,979 | 🐛 101 | 🌐 TypeScript | 📅 2026-12-01 - Pure and powerful Bitcoin library.
-* [js-git](https://github.com/creationix/js-git) ⭐ 3,839 | 🐛 47 | 🌐 JavaScript | 📅 2026-06-20 - JavaScript implementation of Git.
-* [Pipcook](https://github.com/alibaba/pipcook) ⭐ 2,589 | 🐛 74 | 🌐 TypeScript | 📅 2026-12-03 - Front-end algorithm framework to create a machine learning pipeline.
-* [ipfs](https://github.com/ipfs/helia) ⭐ 1,364 | 🐛 36 | 🌐 TypeScript | 📅 2026-12-01 - Distributed file system that seeks to connect all computing devices with the same system of files.
-* [YodaOS](https://github.com/yodaos-project/yodaos) ⭐ 1,228 | 🐛 1 | 🌐 C | 📅 2019-12-04 - AI operating system.
-* [peercast](https://github.com/mafintosh/peercast) ⭐ 519 | 🐛 9 | 🌐 JavaScript | 📅 2018-05-07 - Stream a torrent video to Chromecast.
+* [xlsx](https://github.com/SheetJS/sheetjs) ⭐ 36,336 | 🐛 133 | 📅 2024-04-18 - Pure JS Excel spreadsheet reader and writer.
+* [webtorrent](https://github.com/webtorrent/webtorrent) ⭐ 31,513 | 🐛 93 | 🌐 JavaScript | 📅 2027-01-01 - Streaming torrent client for Node.js and the browser.
+* [Brain.js](https://github.com/BrainJS/brain.js) ⭐ 14,852 | 🐛 92 | 🌐 TypeScript | 📅 2024-09-26 - Machine-learning framework.
+* [Cytoscape.js](https://github.com/cytoscape/cytoscape.js) ⭐ 11,353 | 🐛 106 | 🌐 JavaScript | 📅 2027-01-01 - Graph theory (a.k.a. network) modeling and analysis.
+* [PDFKit](https://github.com/foliojs/pdfkit) ⭐ 10,750 | 🐛 359 | 🌐 JavaScript | 📅 2027-01-02 - PDF generation library.
+* [turf](https://github.com/Turfjs/turf) ⭐ 10,634 | 🐛 385 | 🌐 TypeScript | 📅 2026-12-28 - Modular geospatial processing and analysis engine.
+* [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) ⭐ 8,419 | 🐛 377 | 🌐 JavaScript | 📅 2026-12-31 - Pure JavaScript implementation of Git.
+* [NodeOS](https://github.com/NodeOS/NodeOS) ⭐ 7,343 | 🐛 163 | 🌐 Shell | 📅 2023-03-07 - The first operating system powered by npm.
+* [peerflix](https://github.com/mafintosh/peerflix) ⭐ 6,268 | 🐛 140 | 🌐 JavaScript | 📅 2022-06-19 - Streaming torrent client.
+* [BitcoinJS](https://github.com/bitcoinjs/bitcoinjs-lib) ⭐ 6,010 | 🐛 67 | 🌐 JavaScript | 📅 2026-10-26 - Clean, readable, proven Bitcoin library.
+* [Bitcore](https://github.com/bitpay/bitcore) ⭐ 4,976 | 🐛 111 | 🌐 TypeScript | 📅 2026-12-30 - Pure and powerful Bitcoin library.
+* [js-git](https://github.com/creationix/js-git) ⭐ 3,836 | 🐛 47 | 🌐 JavaScript | 📅 2026-06-20 - JavaScript implementation of Git.
+* [Pipcook](https://github.com/alibaba/pipcook) ⭐ 2,591 | 🐛 75 | 🌐 TypeScript | 📅 2027-01-02 - Front-end algorithm framework to create a machine learning pipeline.
+* [ipfs](https://github.com/ipfs/helia) ⭐ 1,369 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-28 - Distributed file system that seeks to connect all computing devices with the same system of files.
+* [YodaOS](https://github.com/yodaos-project/yodaos) ⭐ 1,230 | 🐛 1 | 🌐 C | 📅 2019-12-04 - AI operating system.
+* [peercast](https://github.com/mafintosh/peercast) ⭐ 518 | 🐛 9 | 🌐 JavaScript | 📅 2018-05-07 - Stream a torrent video to Chromecast.
 * [webcat](https://github.com/mafintosh/webcat) ⭐ 451 | 🐛 10 | 🌐 JavaScript | 📅 2020-07-28 - p2p pipe across the web using WebRTC that uses your GitHub private/public key for authentication.
 * [peerwiki](https://github.com/mafintosh/peerwiki) ⭐ 319 | 🐛 3 | 🌐 JavaScript | 📅 2018-02-09 - All of Wikipedia on BitTorrent.
 * [stackgl](https://github.com/stackgl) - Open software ecosystem for WebGL, built on top of browserify and npm.
 
 ### Command-line apps
 
-* [ESLint](https://github.com/eslint/eslint) ⭐ 27,668 | 🐛 162 | 🌐 JavaScript | 📅 2026-12-02 - The pluggable linting utility for JavaScript.
-* [localtunnel](https://github.com/localtunnel/localtunnel) ⭐ 22,507 | 🐛 168 | 🌐 JavaScript | 📅 2025-08-29 - Expose your localhost to the world.
-* [http-server](https://github.com/http-party/http-server) ⭐ 14,246 | 🐛 114 | 🌐 JavaScript | 📅 2026-04-15 - Simple, zero-config command-line HTTP server.
-* [gtop](https://github.com/aksakalli/gtop) ⭐ 9,934 | 🐛 41 | 🌐 JavaScript | 📅 2025-11-06 - System monitoring dashboard for the terminal.
-* [npkill](https://github.com/voidcosmos/npkill) ⭐ 9,775 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-16 - Easily find and remove old and heavy node\_modules folders.
-* [pageres](https://github.com/sindresorhus/pageres) ⭐ 9,727 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-09 - Capture website screenshots.
-* [taskbook](https://github.com/klaussinani/taskbook) ⭐ 9,349 | 🐛 106 | 🌐 JavaScript | 📅 2025-11-03 - Tasks, boards & notes for the command-line habitat.
-* [XO](https://github.com/xojs/xo) ⭐ 7,996 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Enforce strict code style using the JavaScript happiness style.
-* [np](https://github.com/sindresorhus/np) ⭐ 7,711 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-24 - Better `npm publish`.
-* [fkill](https://github.com/sindresorhus/fkill-cli) ⭐ 7,013 | 🐛 6 | 🌐 JavaScript | 📅 2025-11-09 - Fabulously kill processes. Cross-platform.
-* [jscpd](https://github.com/kucherenko/jscpd) ⭐ 6,651 | 🐛 59 | 🌐 Rust | 📅 2026-11-29 - Copy/paste detector for source code.
+* [ESLint](https://github.com/eslint/eslint) ⭐ 27,835 | 🐛 179 | 🌐 JavaScript | 📅 2027-01-02 - The pluggable linting utility for JavaScript.
+* [localtunnel](https://github.com/localtunnel/localtunnel) ⭐ 22,506 | 🐛 168 | 🌐 JavaScript | 📅 2025-08-29 - Expose your localhost to the world.
+* [http-server](https://github.com/http-party/http-server) ⭐ 14,241 | 🐛 118 | 🌐 JavaScript | 📅 2026-04-15 - Simple, zero-config command-line HTTP server.
+* [gtop](https://github.com/aksakalli/gtop) ⭐ 9,922 | 🐛 41 | 🌐 JavaScript | 📅 2025-11-06 - System monitoring dashboard for the terminal.
+* [npkill](https://github.com/voidcosmos/npkill) ⭐ 9,870 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-05 - Easily find and remove old and heavy node\_modules folders.
+* [pageres](https://github.com/sindresorhus/pageres) ⭐ 9,726 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-09 - Capture website screenshots.
+* [taskbook](https://github.com/klaussinani/taskbook) ⭐ 9,351 | 🐛 106 | 🌐 JavaScript | 📅 2025-11-03 - Tasks, boards & notes for the command-line habitat.
+* [XO](https://github.com/xojs/xo) ⭐ 7,990 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Enforce strict code style using the JavaScript happiness style.
+* [np](https://github.com/sindresorhus/np) ⭐ 7,708 | 🐛 6 | 🌐 JavaScript | 📅 2026-10-24 - Better `npm publish`.
+* [fkill](https://github.com/sindresorhus/fkill-cli) ⭐ 7,008 | 🐛 6 | 🌐 JavaScript | 📅 2025-11-09 - Fabulously kill processes. Cross-platform.
+* [jscpd](https://github.com/kucherenko/jscpd) ⭐ 6,774 | 🐛 69 | 🌐 Rust | 📅 2027-01-02 - Copy/paste detector for source code.
 * [carbon-now-cli](https://github.com/mixn/carbon-now-cli) ⭐ 6,034 | 🐛 8 | 🌐 TypeScript | 📅 2025-11-14 - Beautiful images of your code — from right inside your terminal.
-* [themer](https://github.com/themerdev/themer) ⭐ 5,867 | 🐛 20 | 🌐 TypeScript | 📅 2026-06-27 - Generate themes for your editor, terminal, wallpaper, Slack, and more.
-* [Live Server](https://github.com/tapio/live-server) ⭐ 4,571 | 🐛 212 | 🌐 JavaScript | 📅 2024-04-28 - Development HTTP-server with livereload capability.
-* [svg-term-cli](https://github.com/marionebl/svg-term-cli) ⭐ 4,249 | 🐛 48 | 🌐 JavaScript | 📅 2024-05-01 - Share terminal sessions via SVG.
-* [vtop](https://github.com/MrRio/vtop) ⭐ 4,169 | 🐛 80 | 🌐 JavaScript | 📅 2020-10-08 - More better top, with nice charts.
-* [speed-test](https://github.com/sindresorhus/speed-test) ⭐ 3,944 | 🐛 4 | 🌐 JavaScript | 📅 2021-12-03 - Test your internet connection speed and ping.
-* [cost-of-modules](https://github.com/siddharthkp/cost-of-modules) ⭐ 2,847 | 🐛 15 | 🌐 JavaScript | 📅 2023-07-24 - Find out which dependencies are slowing you down.
-* [trash](https://github.com/sindresorhus/trash) ⭐ 2,665 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-18 - Safer alternative to `rm`.
-* [license-checker](https://github.com/davglass/license-checker) ⭐ 1,679 | 🐛 97 | 🌐 JavaScript | 📅 2024-01-29 - Check licenses of your app's dependencies.
-* [is-online](https://github.com/sindresorhus/is-online) ⭐ 1,356 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Check if the internet connection is up.
-* [auto-install](https://github.com/siddharthkp/auto-install) ⭐ 1,202 | 🐛 17 | 🌐 JavaScript | 📅 2021-05-17 - Auto installs dependencies as you code.
+* [themer](https://github.com/themerdev/themer) ⭐ 5,869 | 🐛 16 | 🌐 TypeScript | 📅 2027-01-01 - Generate themes for your editor, terminal, wallpaper, Slack, and more.
+* [Live Server](https://github.com/tapio/live-server) ⭐ 4,568 | 🐛 212 | 🌐 JavaScript | 📅 2024-04-28 - Development HTTP-server with livereload capability.
+* [svg-term-cli](https://github.com/marionebl/svg-term-cli) ⭐ 4,248 | 🐛 48 | 🌐 JavaScript | 📅 2024-05-01 - Share terminal sessions via SVG.
+* [vtop](https://github.com/MrRio/vtop) ⭐ 4,170 | 🐛 81 | 🌐 JavaScript | 📅 2020-10-08 - More better top, with nice charts.
+* [speed-test](https://github.com/sindresorhus/speed-test) ⭐ 3,943 | 🐛 4 | 🌐 JavaScript | 📅 2021-12-03 - Test your internet connection speed and ping.
+* [cost-of-modules](https://github.com/siddharthkp/cost-of-modules) ⭐ 2,846 | 🐛 15 | 🌐 JavaScript | 📅 2023-07-24 - Find out which dependencies are slowing you down.
+* [trash](https://github.com/sindresorhus/trash) ⭐ 2,666 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-18 - Safer alternative to `rm`.
+* [license-checker](https://github.com/davglass/license-checker) ⚠️ Archived - Check licenses of your app's dependencies.
+* [is-online](https://github.com/sindresorhus/is-online) ⭐ 1,355 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Check if the internet connection is up.
+* [auto-install](https://github.com/siddharthkp/auto-install) ⭐ 1,201 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-21 - Auto installs dependencies as you code.
 * [trymodule](https://github.com/victorb/trymodule) ⭐ 1,126 | 🐛 16 | 🌐 JavaScript | 📅 2017-04-03 - Try out npm packages in the terminal.
-* [wallpaper](https://github.com/sindresorhus/wallpaper) ⭐ 1,090 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-20 - Change the desktop wallpaper.
-* [public-ip](https://github.com/sindresorhus/public-ip) ⭐ 1,059 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Get your public IP address.
-* [David](https://github.com/alanshaw/david) ⭐ 965 | 🐛 41 | 🌐 JavaScript | 📅 2022-12-10 - Tells you when your package npm dependencies are out of date.
+* [wallpaper](https://github.com/sindresorhus/wallpaper) ⭐ 1,088 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-20 - Change the desktop wallpaper.
+* [public-ip](https://github.com/sindresorhus/public-ip) ⭐ 1,055 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Get your public IP address.
+* [David](https://github.com/alanshaw/david) ⭐ 964 | 🐛 41 | 🌐 JavaScript | 📅 2022-12-10 - Tells you when your package npm dependencies are out of date.
 * [atmo](https://github.com/Raathigesh/Atmo) ⭐ 812 | 🐛 5 | 🌐 TypeScript | 📅 2021-05-31 - Server-side API mocking.
 * [dark-mode](https://github.com/sindresorhus/dark-mode) ⭐ 688 | 🐛 0 | 🌐 Swift | 📅 2025-09-11 - Toggle the macOS Dark Mode.
 * [discharge](https://github.com/brandonweiss/discharge) ⭐ 644 | 🐛 20 | 🌐 JavaScript | 📅 2021-04-09 - Easily deploy static websites to Amazon S3.
-* [diff2html-cli](https://github.com/rtfpessoa/diff2html-cli) ⭐ 610 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01 - Pretty git diff to HTML generator.
-* [clipboard-cli](https://github.com/sindresorhus/clipboard-cli) ⭐ 511 | 🐛 0 | 🌐 JavaScript | 📅 2026-02-03 - Copy & paste on the terminal.
+* [diff2html-cli](https://github.com/rtfpessoa/diff2html-cli) ⭐ 615 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-30 - Pretty git diff to HTML generator.
+* [clipboard-cli](https://github.com/sindresorhus/clipboard-cli) ⭐ 510 | 🐛 0 | 🌐 JavaScript | 📅 2026-02-03 - Copy & paste on the terminal.
 * [browser-run](https://github.com/juliangruber/browser-run) ⭐ 463 | 🐛 16 | 🌐 JavaScript | 📅 2024-10-30 - Easily run code in a browser environment.
-* [cpy](https://github.com/sindresorhus/cpy) ⭐ 441 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-01 - Copy files.
-* [pjs](https://github.com/danielstjules/pjs) ⭐ 416 | 🐛 2 | 🌐 JavaScript | 📅 2023-02-09 - Pipeable JavaScript. Quickly filter, map, and reduce from the terminal.
-* [is-up](https://github.com/sindresorhus/is-up) ⭐ 387 | 🐛 0 | 🌐 JavaScript | 📅 2021-09-18 - Check whether a website is up or down.
-* [bcat](https://github.com/kessler/node-bcat) ⭐ 344 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-02 - Pipe command output to web browsers.
-* [pen](https://github.com/hatashiro/pen) ⭐ 331 | 🐛 2 | 🌐 JavaScript | 📅 2020-09-24 - Live Markdown preview in the browser from your favorite editor.
-* [cash-cli](https://github.com/xxczaki/cash-cli) ⭐ 268 | 🐛 16 | 🌐 JavaScript | 📅 2026-04-30 - Convert between 170 currencies.
-* [Jsome](https://github.com/Javascipt/Jsome) ⭐ 251 | 🐛 15 | 🌐 JavaScript | 📅 2023-11-29 - Pretty prints JSON with configurable colors and indentation.
+* [cpy](https://github.com/sindresorhus/cpy) ⭐ 440 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-01 - Copy files.
+* [pjs](https://github.com/danielstjules/pjs) ⭐ 415 | 🐛 2 | 🌐 JavaScript | 📅 2023-02-09 - Pipeable JavaScript. Quickly filter, map, and reduce from the terminal.
+* [is-up](https://github.com/sindresorhus/is-up) ⭐ 385 | 🐛 0 | 🌐 JavaScript | 📅 2021-09-18 - Check whether a website is up or down.
+* [bcat](https://github.com/kessler/node-bcat) ⭐ 343 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-06 - Pipe command output to web browsers.
+* [pen](https://github.com/hatashiro/pen) ⭐ 330 | 🐛 2 | 🌐 JavaScript | 📅 2020-09-24 - Live Markdown preview in the browser from your favorite editor.
+* [cash-cli](https://github.com/xxczaki/cash-cli) ⭐ 267 | 🐛 17 | 🌐 JavaScript | 📅 2026-04-30 - Convert between 170 currencies.
+* [Jsome](https://github.com/Javascipt/Jsome) ⭐ 250 | 🐛 15 | 🌐 JavaScript | 📅 2023-11-29 - Pretty prints JSON with configurable colors and indentation.
 * [normit](https://github.com/pawurb/normit) ⚠️ Archived - Google Translate with speech synthesis in your terminal.
-* [npm-home](https://github.com/sindresorhus/npm-home) ⭐ 199 | 🐛 1 | 🌐 JavaScript | 📅 2024-07-25 - Open the npm page of a package.
-* [gh-home](https://github.com/sindresorhus/gh-home) ⭐ 193 | 🐛 1 | 🌐 JavaScript | 📅 2024-07-21 - Open the GitHub page of the repo in the current directory.
-* [npm-name](https://github.com/sindresorhus/npm-name) ⭐ 176 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-16 - Check a package name's availability on npm.
-* [empty-trash](https://github.com/sindresorhus/empty-trash) ⭐ 134 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-14 - Empty the trash.
-* [tmpin](https://github.com/sindresorhus/tmpin) ⭐ 127 | 🐛 0 | 🌐 JavaScript | 📅 2021-08-17 - Adds stdin support to any CLI app that accepts file input.
-* [mobicon](https://github.com/samverschueren/mobicon-cli) ⭐ 124 | 🐛 3 | 🌐 JavaScript | 📅 2021-02-10 - Mobile app icon generator.
-* [mobisplash](https://github.com/samverschueren/mobisplash-cli) ⭐ 75 | 🐛 0 | 🌐 JavaScript | 📅 2017-03-30 - Mobile app splash screen generator.
+* [npm-home](https://github.com/sindresorhus/npm-home) ⭐ 198 | 🐛 1 | 🌐 JavaScript | 📅 2024-07-25 - Open the npm page of a package.
+* [gh-home](https://github.com/sindresorhus/gh-home) ⭐ 192 | 🐛 1 | 🌐 JavaScript | 📅 2024-07-21 - Open the GitHub page of the repo in the current directory.
+* [npm-name](https://github.com/sindresorhus/npm-name) ⭐ 174 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-16 - Check a package name's availability on npm.
+* [empty-trash](https://github.com/sindresorhus/empty-trash) ⭐ 133 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-14 - Empty the trash.
+* [tmpin](https://github.com/sindresorhus/tmpin) ⭐ 126 | 🐛 0 | 🌐 JavaScript | 📅 2021-08-17 - Adds stdin support to any CLI app that accepts file input.
+* [mobicon](https://github.com/samverschueren/mobicon-cli) ⭐ 123 | 🐛 3 | 🌐 JavaScript | 📅 2021-02-10 - Mobile app icon generator.
+* [mobisplash](https://github.com/samverschueren/mobisplash-cli) ⭐ 74 | 🐛 0 | 🌐 JavaScript | 📅 2017-03-30 - Mobile app splash screen generator.
 
 ### Functional programming
 
-* [lodash](https://github.com/lodash/lodash) ⭐ 61,364 | 🐛 131 | 🌐 JavaScript | 📅 2026-10-01 - Utility library delivering consistency, customization, performance, & extras. A better and faster Underscore.js.
-* [immutable](https://github.com/immutable-js/immutable-js) ⭐ 33,012 | 🐛 159 | 🌐 TypeScript | 📅 2026-12-02 - Immutable data collections.
-* [RxJS](https://github.com/reactivex/rxjs) ⭐ 31,725 | 🐛 205 | 🌐 TypeScript | 📅 2026-11-19 - Functional reactive library for transforming, composing, and querying various kinds of data.
-* [Ramda](https://github.com/ramda/ramda) ⭐ 24,057 | 🐛 183 | 🌐 JavaScript | 📅 2026-10-12 - Utility library with a focus on flexible functional composition enabled by automatic currying and reversed argument order. Avoids mutating data.
-* [Kefir.js](https://github.com/kefirjs/kefir) ⭐ 1,884 | 🐛 41 | 🌐 JavaScript | 📅 2024-06-20 - Reactive library with focus on high performance and low memory usage.
-* [Mout](https://github.com/mout/mout) ⭐ 1,280 | 🐛 22 | 🌐 JavaScript | 📅 2023-10-24 - Utility library with the biggest difference between other existing solutions is that you can choose to load only the modules/functions that you need, no extra overhead.
+* [lodash](https://github.com/lodash/lodash) ⭐ 61,573 | 🐛 156 | 🌐 JavaScript | 📅 2027-01-01 - Utility library delivering consistency, customization, performance, & extras. A better and faster Underscore.js.
+* [immutable](https://github.com/immutable-js/immutable-js) ⭐ 33,013 | 🐛 182 | 🌐 TypeScript | 📅 2026-12-28 - Immutable data collections.
+* [RxJS](https://github.com/reactivex/rxjs) ⭐ 31,748 | 🐛 210 | 🌐 TypeScript | 📅 2026-12-29 - Functional reactive library for transforming, composing, and querying various kinds of data.
+* [Ramda](https://github.com/ramda/ramda) ⭐ 24,032 | 🐛 224 | 🌐 JavaScript | 📅 2027-01-01 - Utility library with a focus on flexible functional composition enabled by automatic currying and reversed argument order. Avoids mutating data.
+* [Kefir.js](https://github.com/kefirjs/kefir) ⭐ 1,883 | 🐛 41 | 🌐 JavaScript | 📅 2024-06-20 - Reactive library with focus on high performance and low memory usage.
+* [Mout](https://github.com/mout/mout) ⭐ 1,278 | 🐛 22 | 🌐 JavaScript | 📅 2023-10-24 - Utility library with the biggest difference between other existing solutions is that you can choose to load only the modules/functions that you need, no extra overhead.
 
 ### HTTP
 
-* [axios](https://github.com/axios/axios) ⭐ 109,520 | 🐛 143 | 🌐 JavaScript | 📅 2026-12-02 - Promise based HTTP client (works in the browser too).
-* [superagent](https://github.com/visionmedia/superagent) ⭐ 16,643 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-07 - HTTP request library.
-* [got](https://github.com/sindresorhus/got) ⭐ 14,972 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20 - Nicer interface to the built-in `http` module.
-* [node-fetch](https://github.com/node-fetch/node-fetch) ⭐ 8,845 | 🐛 254 | 🌐 JavaScript | 📅 2026-05-12 - `window.fetch` for Node.js.
-* [undici](https://github.com/nodejs/undici) ⭐ 7,808 | 🐛 458 | 🌐 JavaScript | 📅 2026-12-03 - High performance HTTP client written from scratch with zero dependencies.
+* [axios](https://github.com/axios/axios) ⭐ 109,655 | 🐛 242 | 🌐 JavaScript | 📅 2027-01-02 - Promise based HTTP client (works in the browser too).
+* [superagent](https://github.com/visionmedia/superagent) ⭐ 16,637 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-07 - HTTP request library.
+* [got](https://github.com/sindresorhus/got) ⭐ 14,964 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-16 - Nicer interface to the built-in `http` module.
+* [node-fetch](https://github.com/node-fetch/node-fetch) ⭐ 8,845 | 🐛 268 | 🌐 JavaScript | 📅 2026-05-12 - `window.fetch` for Node.js.
+* [undici](https://github.com/nodejs/undici) ⭐ 7,857 | 🐛 499 | 🌐 JavaScript | 📅 2027-01-02 - High performance HTTP client written from scratch with zero dependencies.
 * [ky-universal](https://github.com/sindresorhus/ky-universal) ⚠️ Archived - Universal HTTP client based on Fetch.
-* [purest](https://github.com/simov/purest) ⭐ 566 | 🐛 3 | 🌐 JavaScript | 📅 2024-01-15 - REST client.
-* [global-agent](https://github.com/gajus/global-agent) ⭐ 421 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-24 - Global HTTP/HTTPS proxy agent that is configurable using environment variables.
-* [gotql](https://github.com/khaosdoctor/gotql) ⭐ 407 | 🐛 1 | 🌐 TypeScript | 📅 2024-12-18 - GraphQL request library built on [got](https://github.com/sindresorhus/got) ⭐ 14,972 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20.
+* [purest](https://github.com/simov/purest) ⭐ 565 | 🐛 3 | 🌐 JavaScript | 📅 2024-01-15 - REST client.
+* [global-agent](https://github.com/gajus/global-agent) ⭐ 422 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-18 - Global HTTP/HTTPS proxy agent that is configurable using environment variables.
+* [gotql](https://github.com/khaosdoctor/gotql) ⭐ 406 | 🐛 1 | 🌐 TypeScript | 📅 2024-12-18 - GraphQL request library built on [got](https://github.com/sindresorhus/got) ⭐ 14,964 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-16.
 * [http-fake-backend](https://github.com/micromata/http-fake-backend) ⚠️ Archived - Build a fake backend by providing the content of JSON files or JavaScript objects through configurable routes.
-* [smoke](https://github.com/sinedied/smoke) ⭐ 207 | 🐛 4 | 🌐 JavaScript | 📅 2026-02-02 - File-based HTTP mock server with recording abilities.
+* [smoke](https://github.com/sinedied/smoke) ⭐ 205 | 🐛 4 | 🌐 JavaScript | 📅 2026-02-02 - File-based HTTP mock server with recording abilities.
 * [cacheable-request](https://github.com/lukechilds/cacheable-request) - Wrap native HTTP requests with RFC compliant cache support.
 
 ### Debugging / Profiling
 
-* [debug](https://github.com/debug-js/debug) ⭐ 11,469 | 🐛 99 | 🌐 JavaScript | 📅 2026-10-14 - Tiny debugging utility.
-* [0x](https://github.com/davidmarkclements/0x) ⭐ 3,552 | 🐛 1 | 🌐 JavaScript | 📅 2025-09-30 - Flamegraph profiling.
-* [why-is-node-running](https://github.com/mafintosh/why-is-node-running) ⭐ 1,952 | 🐛 11 | 🌐 JavaScript | 📅 2026-10-09 - Node.js is running but you don't know why?
-* [leakage](https://github.com/andywer/leakage) ⭐ 1,590 | 🐛 11 | 🌐 JavaScript | 📅 2023-01-27 - Write memory leak tests.
-* [llnode](https://github.com/nodejs/llnode) ⭐ 1,169 | 🐛 70 | 🌐 C++ | 📅 2024-12-21 - Post-mortem analysis tool which allows you to inspect objects and get insights from a crashed Node.js process.
-* [swagger-stats](https://github.com/slanatech/swagger-stats) ⭐ 931 | 🐛 78 | 🌐 JavaScript | 📅 2024-04-22 - Trace API calls and monitor API performance, health, and usage metrics.
-* [njsTrace](https://github.com/valyouw/njstrace) ⭐ 378 | 🐛 2 | 🌐 JavaScript | 📅 2025-11-14 - Instrument and trace your code, see all function calls, arguments, return values, as well as the time spent in each function.
+* [debug](https://github.com/debug-js/debug) ⭐ 11,471 | 🐛 106 | 🌐 JavaScript | 📅 2026-10-14 - Tiny debugging utility.
+* [0x](https://github.com/davidmarkclements/0x) ⭐ 3,550 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-30 - Flamegraph profiling.
+* [why-is-node-running](https://github.com/mafintosh/why-is-node-running) ⭐ 1,952 | 🐛 12 | 🌐 JavaScript | 📅 2026-10-09 - Node.js is running but you don't know why?
+* [leakage](https://github.com/andywer/leakage) ⭐ 1,586 | 🐛 11 | 🌐 JavaScript | 📅 2023-01-27 - Write memory leak tests.
+* [llnode](https://github.com/nodejs/llnode) ⭐ 1,167 | 🐛 70 | 🌐 C++ | 📅 2024-12-21 - Post-mortem analysis tool which allows you to inspect objects and get insights from a crashed Node.js process.
+* [swagger-stats](https://github.com/slanatech/swagger-stats) ⭐ 930 | 🐛 78 | 🌐 JavaScript | 📅 2024-04-22 - Trace API calls and monitor API performance, health, and usage metrics.
+* [njsTrace](https://github.com/valyouw/njstrace) ⭐ 377 | 🐛 2 | 🌐 JavaScript | 📅 2025-11-14 - Instrument and trace your code, see all function calls, arguments, return values, as well as the time spent in each function.
 * [locus](https://github.com/alidavut/locus) ⚠️ Archived - Starts a REPL at runtime that has access to all variables.
-* [stackman](https://github.com/watson/stackman) ⭐ 256 | 🐛 13 | 🌐 JavaScript | 📅 2023-12-03 - Enhance an error stacktrace with code excerpts and other goodies.
-* [thetool](https://github.com/sfninja/thetool) ⭐ 223 | 🐛 14 | 🌐 JavaScript | 📅 2023-01-03 - Capture different CPU, memory, and other profiles for your app in Chrome DevTools friendly format.
-* [NiM](https://github.com/june07/nim) ⭐ 208 | 🐛 11 | 🌐 JavaScript | 📅 2026-05-09 - Manages DevTools debugging workflow.
+* [stackman](https://github.com/watson/stackman) ⭐ 255 | 🐛 13 | 🌐 JavaScript | 📅 2023-12-03 - Enhance an error stacktrace with code excerpts and other goodies.
+* [thetool](https://github.com/sfninja/thetool) ⭐ 222 | 🐛 14 | 🌐 JavaScript | 📅 2023-01-03 - Capture different CPU, memory, and other profiles for your app in Chrome DevTools friendly format.
+* [NiM](https://github.com/june07/nim) ⭐ 206 | 🐛 11 | 🌐 JavaScript | 📅 2026-05-09 - Manages DevTools debugging workflow.
 * [ctrace](https://github.com/automation-stack/ctrace) ⭐ 121 | 🐛 0 | 🌐 JavaScript | 📅 2019-11-18 - Well-formatted and improved trace system calls and signals.
-* [dats](https://github.com/immobiliare/dats) ⭐ 105 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-30 - Minimalistic and zero-dependencies [StatsD](https://github.com/statsd/statsd) ⭐ 18,078 | 🐛 94 | 🌐 JavaScript | 📅 2025-05-20 client.
-* [vstream](https://github.com/joyent/node-vstream) ⭐ 59 | 🐛 6 | 🌐 JavaScript | 📅 2021-11-02 - Instrumentable streams mix-ins to inspect a pipeline of streams.
+* [dats](https://github.com/immobiliare/dats) ⭐ 104 | 🐛 2 | 🌐 TypeScript | 📅 2026-06-30 - Minimalistic and zero-dependencies [StatsD](https://github.com/statsd/statsd) ⭐ 18,081 | 🐛 96 | 🌐 JavaScript | 📅 2025-05-20 client.
+* [vstream](https://github.com/joyent/node-vstream) ⭐ 58 | 🐛 6 | 🌐 JavaScript | 📅 2021-11-02 - Instrumentable streams mix-ins to inspect a pipeline of streams.
 
 ### Logging
 
-* [winston](https://github.com/winstonjs/winston) ⭐ 24,529 | 🐛 555 | 🌐 JavaScript | 📅 2026-07-20 - Multi-transport async logging library.
-* [pino](https://github.com/pinojs/pino) ⭐ 18,328 | 🐛 173 | 🌐 JavaScript | 📅 2026-11-27 - Extremely fast logger inspired by Bunyan.
-* [consola](https://github.com/unjs/consola) ⭐ 7,420 | 🐛 112 | 🌐 TypeScript | 📅 2026-12-02 - Console logger.
-* [storyboard](https://github.com/guigrpa/storyboard) ⭐ 769 | 🐛 21 | 🌐 JavaScript | 📅 2023-01-13 - End-to-end, hierarchical, real-time, colorful logs and stories.
-* [console-log-level](https://github.com/watson/console-log-level) ⭐ 113 | 🐛 8 | 🌐 JavaScript | 📅 2023-12-03 - The most simple logger imaginable with support for log levels and custom prefixes.
+* [winston](https://github.com/winstonjs/winston) ⭐ 24,519 | 🐛 564 | 🌐 JavaScript | 📅 2026-07-20 - Multi-transport async logging library.
+* [pino](https://github.com/pinojs/pino) ⭐ 18,342 | 🐛 192 | 🌐 JavaScript | 📅 2026-12-31 - Extremely fast logger inspired by Bunyan.
+* [consola](https://github.com/unjs/consola) ⭐ 7,433 | 🐛 90 | 🌐 TypeScript | 📅 2026-12-28 - Console logger.
+* [storyboard](https://github.com/guigrpa/storyboard) ⭐ 766 | 🐛 21 | 🌐 JavaScript | 📅 2023-01-13 - End-to-end, hierarchical, real-time, colorful logs and stories.
+* [console-log-level](https://github.com/watson/console-log-level) ⭐ 112 | 🐛 8 | 🌐 JavaScript | 📅 2023-12-03 - The most simple logger imaginable with support for log levels and custom prefixes.
 
 ### Command-line utilities
 
-* [zx](https://github.com/google/zx) ⭐ 45,877 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-05 - Write shell scripts in JavaScript.
-* [Ink](https://github.com/vadimdemedes/ink) ⭐ 40,352 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-24 - React for interactive command-line apps.
-* [chalk](https://github.com/chalk/chalk) ⭐ 23,344 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-22 - Terminal string styling done right.
-* [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) ⭐ 21,643 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-02 - Interactive command-line prompt.
-* [Bit](https://github.com/teambit/bit) ⭐ 18,509 | 🐛 76 | 🌐 TypeScript | 📅 2026-12-02 - Create, maintain, find and use small modules and components across repositories.
-* [shelljs](https://github.com/shelljs/shelljs) ⭐ 14,397 | 🐛 134 | 🌐 JavaScript | 📅 2026-10-25 - Portable Unix shell commands.
-* [blessed](https://github.com/chjj/blessed) ⭐ 11,885 | 🐛 254 | 🌐 JavaScript | 📅 2024-03-22 - Curses-like library.
-* [yargs](https://github.com/yargs/yargs) ⭐ 11,509 | 🐛 201 | 🌐 JavaScript | 📅 2026-11-30 - Command-line parser that automatically generates an elegant user-interface.
-* [ora](https://github.com/sindresorhus/ora) ⭐ 9,780 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - Elegant terminal spinner.
-* [oclif](https://github.com/oclif/oclif) ⭐ 9,616 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-02 - CLI framework complete with parser, automatic documentation, testing, and plugins.
+* [zx](https://github.com/google/zx) ⚠️ Archived - Write shell scripts in JavaScript.
+* [Ink](https://github.com/vadimdemedes/ink) ⭐ 40,433 | 🐛 38 | 🌐 TypeScript | 📅 2027-01-01 - React for interactive command-line apps.
+* [chalk](https://github.com/chalk/chalk) ⭐ 23,337 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-17 - Terminal string styling done right.
+* [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) ⭐ 21,652 | 🐛 10 | 🌐 TypeScript | 📅 2027-01-02 - Interactive command-line prompt.
+* [Bit](https://github.com/teambit/bit) ⭐ 18,500 | 🐛 79 | 🌐 TypeScript | 📅 2026-12-30 - Create, maintain, find and use small modules and components across repositories.
+* [shelljs](https://github.com/shelljs/shelljs) ⭐ 14,393 | 🐛 130 | 🌐 JavaScript | 📅 2027-01-02 - Portable Unix shell commands.
+* [blessed](https://github.com/chjj/blessed) ⭐ 11,879 | 🐛 254 | 🌐 JavaScript | 📅 2024-03-22 - Curses-like library.
+* [yargs](https://github.com/yargs/yargs) ⭐ 11,507 | 🐛 171 | 🌐 JavaScript | 📅 2026-12-31 - Command-line parser that automatically generates an elegant user-interface.
+* [ora](https://github.com/sindresorhus/ora) ⭐ 9,772 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - Elegant terminal spinner.
+* [oclif](https://github.com/oclif/oclif) ⭐ 9,612 | 🐛 22 | 🌐 TypeScript | 📅 2027-01-01 - CLI framework complete with parser, automatic documentation, testing, and plugins.
 * [cross-env](https://github.com/kentcdodds/cross-env) ⚠️ Archived - Set environment variables cross-platform.
-* [meow](https://github.com/sindresorhus/meow) ⭐ 3,723 | 🐛 3 | 🌐 JavaScript | 📅 2026-07-21 - CLI app helper.
-* [progress](https://github.com/visionmedia/node-progress) ⭐ 2,986 | 🐛 71 | 🌐 JavaScript | 📅 2023-02-13 - Flexible ascii progress bar.
-* [cfonts](https://github.com/dominikwilkowski/cfonts) ⭐ 1,910 | 🐛 5 | 🌐 Rust | 📅 2026-11-21 - Sexy ASCII fonts for the console.
-* [boxen](https://github.com/sindresorhus/boxen) ⭐ 1,678 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-21 - Create boxes in the terminal.
-* [conf](https://github.com/sindresorhus/conf) ⭐ 1,408 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-12 - Simple config handling for your app or module.
+* [meow](https://github.com/sindresorhus/meow) ⭐ 3,721 | 🐛 3 | 🌐 JavaScript | 📅 2026-07-21 - CLI app helper.
+* [progress](https://github.com/visionmedia/node-progress) ⭐ 2,984 | 🐛 71 | 🌐 JavaScript | 📅 2023-02-13 - Flexible ascii progress bar.
+* [cfonts](https://github.com/dominikwilkowski/cfonts) ⭐ 1,914 | 🐛 5 | 🌐 Rust | 📅 2026-12-12 - Sexy ASCII fonts for the console.
+* [boxen](https://github.com/sindresorhus/boxen) ⭐ 1,676 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-21 - Create boxes in the terminal.
+* [conf](https://github.com/sindresorhus/conf) ⭐ 1,404 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-12 - Simple config handling for your app or module.
 * [omelette](https://github.com/f/omelette) ⭐ 1,404 | 🐛 25 | 🌐 CoffeeScript | 📅 2022-01-21 - Shell autocompletion helper.
-* [gradient-string](https://github.com/bokub/gradient-string) ⭐ 1,200 | 🐛 3 | 🌐 TypeScript | 📅 2024-10-12 - Beautiful color gradients in terminal output.
+* [gradient-string](https://github.com/bokub/gradient-string) ⭐ 1,196 | 🐛 3 | 🌐 TypeScript | 📅 2024-10-12 - Beautiful color gradients in terminal output.
 * [log-update](https://github.com/sindresorhus/log-update) ⭐ 1,170 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Log by overwriting the previous output in the terminal. Useful for rendering progress bars, animations, etc.
-* [terminal-image](https://github.com/sindresorhus/terminal-image) ⭐ 1,133 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-09 - Display images in the terminal.
+* [terminal-image](https://github.com/sindresorhus/terminal-image) ⭐ 1,132 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-09 - Display images in the terminal.
 * [drawille](https://github.com/madbence/node-drawille) ⭐ 1,032 | 🐛 1 | 🌐 JavaScript | 📅 2022-10-16 - Draw on the terminal with unicode braille characters.
-* [log-symbols](https://github.com/sindresorhus/log-symbols) ⭐ 774 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Colored symbols for various log levels.
-* [listr2](https://github.com/listr2/listr2) ⭐ 693 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Terminal task list.
-* [terminal-link](https://github.com/sindresorhus/terminal-link) ⭐ 673 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Create clickable links in the terminal.
-* [cli-table3](https://github.com/cli-table/cli-table3) ⭐ 641 | 🐛 35 | 🌐 JavaScript | 📅 2026-04-19 - Pretty unicode tables.
-* [figures](https://github.com/sindresorhus/figures) ⭐ 633 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Unicode symbols with Windows CMD fallbacks.
-* [ansi-escapes](https://github.com/sindresorhus/ansi-escapes) ⭐ 556 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - ANSI escape codes for manipulating the terminal.
-* [insight](https://github.com/yeoman/insight) ⭐ 553 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Helps you understand how your tool is being used by anonymously reporting usage metrics to Google Analytics.
-* [string-width](https://github.com/sindresorhus/string-width) ⭐ 534 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-11 - Get the visual width of a string - the number of columns required to display it.
-* [sparkly](https://github.com/sindresorhus/sparkly) ⭐ 435 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-10 - Generate sparklines `▁▂▃▅▂▇`.
-* [Cliffy](https://github.com/drew-y/cliffy) ⭐ 373 | 🐛 7 | 🌐 TypeScript | 📅 2024-06-16 - Framework for interactive CLIs.
-* [get-stdin](https://github.com/sindresorhus/get-stdin) ⭐ 351 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Easier stdin.
-* [multispinner](https://github.com/codekirei/node-multispinner) ⭐ 295 | 🐛 5 | 🌐 JavaScript | 📅 2020-04-01 - Multiple, simultaneous, individually controllable CLI spinners.
-* [yn](https://github.com/sindresorhus/yn) ⭐ 276 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Parse yes/no like values.
-* [ascii-charts](https://github.com/jstrace/chart) ⭐ 237 | 🐛 3 | 🌐 JavaScript | 📅 2022-05-16 - ASCII bar chart in the terminal.
-* [terminal-size](https://github.com/sindresorhus/terminal-size) ⭐ 149 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-20 - Reliably get the terminal window size.
-* [cli-cursor](https://github.com/sindresorhus/cli-cursor) ⭐ 118 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Toggle the CLI cursor.
-* [cli-truncate](https://github.com/sindresorhus/cli-truncate) ⭐ 99 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - Truncate a string to a specific width in the terminal.
-* [sudo-block](https://github.com/sindresorhus/sudo-block) ⭐ 97 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Block users from running your app with root permissions.
-* [cli-columns](https://github.com/shannonmoeller/cli-columns) ⭐ 37 | 🐛 0 | 🌐 JavaScript | 📅 2021-11-03 - Columnated unicode and ansi-safe text lists.
+* [log-symbols](https://github.com/sindresorhus/log-symbols) ⭐ 772 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Colored symbols for various log levels.
+* [listr2](https://github.com/listr2/listr2) ⭐ 697 | 🐛 1 | 🌐 TypeScript | 📅 2027-01-02 - Terminal task list.
+* [terminal-link](https://github.com/sindresorhus/terminal-link) ⭐ 671 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Create clickable links in the terminal.
+* [cli-table3](https://github.com/cli-table/cli-table3) ⭐ 640 | 🐛 44 | 🌐 JavaScript | 📅 2026-04-19 - Pretty unicode tables.
+* [figures](https://github.com/sindresorhus/figures) ⭐ 632 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Unicode symbols with Windows CMD fallbacks.
+* [ansi-escapes](https://github.com/sindresorhus/ansi-escapes) ⭐ 554 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - ANSI escape codes for manipulating the terminal.
+* [insight](https://github.com/yeoman/insight) ⭐ 552 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Helps you understand how your tool is being used by anonymously reporting usage metrics to Google Analytics.
+* [string-width](https://github.com/sindresorhus/string-width) ⭐ 535 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-11 - Get the visual width of a string - the number of columns required to display it.
+* [sparkly](https://github.com/sindresorhus/sparkly) ⭐ 434 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-10 - Generate sparklines `▁▂▃▅▂▇`.
+* [Cliffy](https://github.com/drew-y/cliffy) ⭐ 372 | 🐛 7 | 🌐 TypeScript | 📅 2024-06-16 - Framework for interactive CLIs.
+* [get-stdin](https://github.com/sindresorhus/get-stdin) ⭐ 350 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Easier stdin.
+* [multispinner](https://github.com/codekirei/node-multispinner) ⭐ 294 | 🐛 5 | 🌐 JavaScript | 📅 2020-04-01 - Multiple, simultaneous, individually controllable CLI spinners.
+* [yn](https://github.com/sindresorhus/yn) ⭐ 275 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Parse yes/no like values.
+* [ascii-charts](https://github.com/jstrace/chart) ⭐ 235 | 🐛 3 | 🌐 JavaScript | 📅 2022-05-16 - ASCII bar chart in the terminal.
+* [terminal-size](https://github.com/sindresorhus/terminal-size) ⭐ 148 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-20 - Reliably get the terminal window size.
+* [cli-cursor](https://github.com/sindresorhus/cli-cursor) ⭐ 117 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Toggle the CLI cursor.
+* [cli-truncate](https://github.com/sindresorhus/cli-truncate) ⭐ 98 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-17 - Truncate a string to a specific width in the terminal.
+* [sudo-block](https://github.com/sindresorhus/sudo-block) ⭐ 96 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Block users from running your app with root permissions.
+* [cli-columns](https://github.com/shannonmoeller/cli-columns) ⭐ 36 | 🐛 0 | 🌐 JavaScript | 📅 2021-11-03 - Columnated unicode and ansi-safe text lists.
 
 ### Build tools
 
-* [Vite](https://github.com/vitejs/vite) ⭐ 84,314 | 🐛 850 | 🌐 TypeScript | 📅 2026-12-02 - Front-end build tool with hot module replacement and static asset bundling.
-* [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 101 | 🌐 JavaScript | 📅 2026-12-03 - Packs modules and assets for the browser.
-* [parcel](https://github.com/parcel-bundler/parcel) ⭐ 44,038 | 🐛 594 | 🌐 Rust | 📅 2026-12-01 - Blazing fast, zero config web app bundler.
-* [gulp](https://github.com/gulpjs/gulp) ⭐ 32,905 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-09 - Streaming and fast build system that favors code over config.
-* [rollup](https://github.com/rollup/rollup) ⭐ 26,318 | 🐛 599 | 🌐 JavaScript | 📅 2026-12-02 - Next-generation ES2015 module bundler.
+* [Vite](https://github.com/vitejs/vite) ⭐ 85,230 | 🐛 920 | 🌐 TypeScript | 📅 2026-12-31 - Front-end build tool with hot module replacement and static asset bundling.
+* [webpack](https://github.com/webpack/webpack) ⭐ 66,021 | 🐛 92 | 🌐 JavaScript | 📅 2027-01-02 - Packs modules and assets for the browser.
+* [parcel](https://github.com/parcel-bundler/parcel) ⭐ 44,036 | 🐛 615 | 🌐 Rust | 📅 2027-01-02 - Blazing fast, zero config web app bundler.
+* [gulp](https://github.com/gulpjs/gulp) ⭐ 32,884 | 🐛 27 | 🌐 JavaScript | 📅 2027-01-01 - Streaming and fast build system that favors code over config.
+* [rollup](https://github.com/rollup/rollup) ⭐ 26,335 | 🐛 637 | 🌐 JavaScript | 📅 2027-01-02 - Next-generation ES2015 module bundler.
 * [pkg](https://github.com/vercel/pkg) ⚠️ Archived - Package your Node.js project into an executable.
-* [Brunch](https://github.com/brunch/brunch) ⭐ 6,752 | 🐛 0 | 🌐 JavaScript | 📅 2026-04-19 - Front-end web app build tool with simple declarative config, fast incremental compilation, and an opinionated workflow.
+* [Brunch](https://github.com/brunch/brunch) ⭐ 6,746 | 🐛 0 | 🌐 JavaScript | 📅 2026-04-19 - Front-end web app build tool with simple declarative config, fast incremental compilation, and an opinionated workflow.
 * [FuseBox](https://github.com/fuse-box/fuse-box) ⚠️ Archived - Fast build system that combines the power of webpack, JSPM and SystemJS, with first-class TypeScript support.
-* [Broccoli](https://github.com/broccolijs/broccoli) ⭐ 3,321 | 🐛 36 | 🌐 JavaScript | 📅 2025-11-17 - Fast, reliable asset pipeline, supporting constant-time rebuilds and compact build definitions.
+* [Broccoli](https://github.com/broccolijs/broccoli) ⭐ 3,319 | 🐛 36 | 🌐 JavaScript | 📅 2025-11-17 - Fast, reliable asset pipeline, supporting constant-time rebuilds and compact build definitions.
 
 ### Hardware
 
-* [johnny-five](https://github.com/rwaldron/johnny-five) ⭐ 13,408 | 🐛 64 | 🌐 JavaScript | 📅 2023-10-24 - Firmata based Arduino Framework.
-* [serialport](https://github.com/serialport/node-serialport) ⭐ 5,998 | 🐛 163 | 🌐 TypeScript | 📅 2026-01-17 - Access serial ports for reading and writing.
-* [usb](https://github.com/node-usb/node-usb) ⭐ 1,655 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-01 - USB library.
-* [onoff](https://github.com/fivdi/onoff) ⭐ 1,257 | 🐛 8 | 🌐 JavaScript | 📅 2024-06-27 - GPIO access and interrupt detection.
-* [pigpio](https://github.com/fivdi/pigpio) ⭐ 965 | 🐛 9 | 🌐 JavaScript | 📅 2023-01-23 - Fast GPIO, PWM, servo control, state change notification, and interrupt handling on the Raspberry Pi.
-* [modbus-serial](https://github.com/yaacov/node-modbus-serial) ⭐ 731 | 🐛 126 | 🌐 JavaScript | 📅 2026-11-03 - A pure JavaScript implementation of MODBUS-RTU (serial and TCP).
-* [i2c-bus](https://github.com/fivdi/i2c-bus) ⭐ 345 | 🐛 10 | 🌐 JavaScript | 📅 2024-03-21 - I2C serial bus access.
-* [gps](https://github.com/infusion/GPS.js) ⭐ 270 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-13 - NMEA parser for handling GPS receivers.
-* [spi-device](https://github.com/fivdi/spi-device) ⭐ 112 | 🐛 5 | 🌐 C++ | 📅 2021-09-26 - SPI serial bus access.
+* [johnny-five](https://github.com/rwaldron/johnny-five) ⭐ 13,408 | 🐛 65 | 🌐 JavaScript | 📅 2023-10-24 - Firmata based Arduino Framework.
+* [serialport](https://github.com/serialport/node-serialport) ⭐ 5,993 | 🐛 164 | 🌐 TypeScript | 📅 2026-01-17 - Access serial ports for reading and writing.
+* [usb](https://github.com/node-usb/node-usb) ⭐ 1,654 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-31 - USB library.
+* [onoff](https://github.com/fivdi/onoff) ⭐ 1,254 | 🐛 8 | 🌐 JavaScript | 📅 2024-06-27 - GPIO access and interrupt detection.
+* [pigpio](https://github.com/fivdi/pigpio) ⭐ 963 | 🐛 9 | 🌐 JavaScript | 📅 2023-01-23 - Fast GPIO, PWM, servo control, state change notification, and interrupt handling on the Raspberry Pi.
+* [modbus-serial](https://github.com/yaacov/node-modbus-serial) ⭐ 732 | 🐛 130 | 🌐 JavaScript | 📅 2026-12-03 - A pure JavaScript implementation of MODBUS-RTU (serial and TCP).
+* [i2c-bus](https://github.com/fivdi/i2c-bus) ⭐ 344 | 🐛 10 | 🌐 JavaScript | 📅 2024-03-21 - I2C serial bus access.
+* [gps](https://github.com/infusion/GPS.js) ⭐ 270 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-08 - NMEA parser for handling GPS receivers.
+* [spi-device](https://github.com/fivdi/spi-device) ⭐ 111 | 🐛 5 | 🌐 C++ | 📅 2021-09-26 - SPI serial bus access.
 
 ### Templating
 
-* [Pug](https://github.com/pugjs/pug) ⭐ 21,821 | 🐛 343 | 🌐 JavaScript | 📅 2026-03-13 - High-performance template engine heavily influenced by Haml.
-* [handlebars.js](https://github.com/handlebars-lang/handlebars.js) ⭐ 18,700 | 🐛 127 | 🌐 JavaScript | 📅 2026-10-06 - Superset of Mustache templates which adds powerful features like helpers and more advanced blocks.
-* [marko](https://github.com/marko-js/marko) ⭐ 14,481 | 🐛 22 | 🌐 JavaScript | 📅 2026-12-02 - HTML-based templating engine that compiles templates to CommonJS modules and supports streaming, async rendering and custom tags.
-* [nunjucks](https://github.com/mozilla/nunjucks) ⭐ 9,015 | 🐛 375 | 🌐 JavaScript | 📅 2026-10-03 - Templating engine with inheritance, asynchronous control, and more (jinja2 inspired).
-* [EJS](https://github.com/mde/ejs) ⭐ 8,139 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-24 - Simple unopinionated templating language.
+* [Pug](https://github.com/pugjs/pug) ⭐ 21,810 | 🐛 348 | 🌐 JavaScript | 📅 2026-03-13 - High-performance template engine heavily influenced by Haml.
+* [handlebars.js](https://github.com/handlebars-lang/handlebars.js) ⭐ 18,691 | 🐛 132 | 🌐 JavaScript | 📅 2026-10-06 - Superset of Mustache templates which adds powerful features like helpers and more advanced blocks.
+* [marko](https://github.com/marko-js/marko) ⭐ 14,496 | 🐛 20 | 🌐 JavaScript | 📅 2027-01-02 - HTML-based templating engine that compiles templates to CommonJS modules and supports streaming, async rendering and custom tags.
+* [nunjucks](https://github.com/mozilla/nunjucks) ⭐ 9,014 | 🐛 383 | 🌐 JavaScript | 📅 2026-12-27 - Templating engine with inheritance, asynchronous control, and more (jinja2 inspired).
+* [EJS](https://github.com/mde/ejs) ⭐ 8,136 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-24 - Simple unopinionated templating language.
 
 ### Web frameworks
 
-* [Next.js](https://github.com/vercel/next.js) ⭐ 143,928 | 🐛 4,172 | 🌐 JavaScript | 📅 2026-12-03 - Minimalistic framework for server-rendered universal JavaScript web apps.
-* [Nest](https://github.com/nestjs/nest) ⭐ 77,278 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02 - Angular-inspired framework for building efficient and scalable server-side apps.
-* [Express](https://github.com/expressjs/express) ⭐ 69,810 | 🐛 269 | 🌐 JavaScript | 📅 2026-12-01 - Web application framework, providing a robust set of features for building single and multi-page, and hybrid web applications.
-* [Nuxt.js](https://github.com/nuxt/nuxt.js) ⭐ 61,183 | 🐛 491 | 🌐 TypeScript | 📅 2026-12-02 - Minimalistic framework for server-rendered Vue.js apps.
-* [Meteor](https://github.com/meteor/meteor) ⭐ 44,787 | 🐛 436 | 🌐 JavaScript | 📅 2026-12-02 - An ultra-simple, database-everywhere, data-on-the-wire, pure-JavaScript web framework. *(You might like [awesome-meteor](https://github.com/Urigo/awesome-meteor) ⭐ 1,407 | 🐛 1 | 📅 2022-03-31)*
-* [Fastify](https://github.com/fastify/fastify) ⭐ 37,489 | 🐛 220 | 🌐 JavaScript | 📅 2026-12-01 - Fast and low overhead web framework.
-* [Koa](https://github.com/koajs/koa) ⭐ 35,682 | 🐛 57 | 🌐 JavaScript | 📅 2026-12-02 - Framework designed by the team behind Express, which aims to be a smaller, more expressive, and more robust foundation for web applications and APIs.
-* [Hono](https://github.com/honojs/hono) ⭐ 33,244 | 🐛 381 | 🌐 TypeScript | 📅 2026-12-02 - Small and fast web framework.
-* [AdonisJs](https://github.com/adonisjs/core) ⭐ 19,196 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - A true MVC framework for Node.js built on solid foundations of Dependency Injection and IoC container.
-* [Feathers](https://github.com/feathersjs/feathers) ⭐ 15,260 | 🐛 130 | 🌐 TypeScript | 📅 2026-12-01 - Microservice framework built in the spirit of Express.
-* [Hapi](https://github.com/hapijs/hapi) ⭐ 14,805 | 🐛 61 | 🌐 JavaScript | 📅 2026-11-25 - Framework for building applications and services.
-* [Restify](https://github.com/restify/node-restify) ⭐ 10,695 | 🐛 135 | 🌐 JavaScript | 📅 2026-10-23 - Enables you to build correct REST web services.
-* [Micro](https://github.com/vercel/micro) ⭐ 10,639 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-20 - Minimalistic microservice framework with an async approach.
-* [TypeGraphQL](https://github.com/MichalLytek/type-graphql) ⭐ 8,092 | 🐛 119 | 🌐 TypeScript | 📅 2026-11-17 - Modern framework for creating GraphQL APIs with TypeScript, using classes and decorators.
-* [Moleculer](https://github.com/moleculerjs/moleculer) ⭐ 6,384 | 🐛 86 | 🌐 JavaScript | 📅 2026-09-07 - Fast & powerful microservices framework.
-* [ThinkJS](https://github.com/thinkjs/thinkjs) ⭐ 5,261 | 🐛 174 | 🌐 JavaScript | 📅 2026-11-28 - Framework with ES2015+ support, WebSockets, REST API.
-* [LoopBack](https://github.com/loopbackio/loopback-next) ⭐ 5,096 | 🐛 347 | 🌐 TypeScript | 📅 2026-12-02 - Powerful framework for creating REST APIs and easily connecting to backend data sources.
-* [seneca](https://github.com/senecajs/seneca) ⭐ 3,956 | 🐛 206 | 🌐 JavaScript | 📅 2026-12-02 - Toolkit for writing microservices.
-* [Ts.ED](https://github.com/tsedio/tsed) ⭐ 3,093 | 🐛 120 | 🌐 TypeScript | 📅 2026-12-02 - Intuitive  TypeScript framework for building server-side apps on top of Express.js or Koa.js.
-* [Tinyhttp](https://github.com/tinyhttp/tinyhttp) ⭐ 2,911 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - Modern and fast Express-like web framework.
-* [ActionHero](https://github.com/actionhero/actionhero) ⭐ 2,411 | 🐛 44 | 🌐 TypeScript | 📅 2026-07-23 - Framework for making reusable & scalable APIs for TCP sockets, WebSockets, and HTTP clients.
-* [Lad](https://github.com/ladjs/lad) ⭐ 2,284 | 🐛 61 | 🌐 JavaScript | 📅 2025-11-29 - Framework made by a former Express TC and Koa member that bundles web, API, job, and proxy servers.
-* [Marble.js](https://github.com/marblejs/marble) ⭐ 2,144 | 🐛 6 | 🌐 TypeScript | 📅 2025-05-03 - Functional reactive framework for building server-side apps, based on TypeScript and RxJS.
+* [Next.js](https://github.com/vercel/next.js) ⭐ 144,255 | 🐛 4,444 | 🌐 JavaScript | 📅 2027-01-02 - Minimalistic framework for server-rendered universal JavaScript web apps.
+* [Nest](https://github.com/nestjs/nest) ⭐ 77,568 | 🐛 84 | 🌐 TypeScript | 📅 2027-01-01 - Angular-inspired framework for building efficient and scalable server-side apps.
+* [Express](https://github.com/expressjs/express) ⭐ 70,001 | 🐛 236 | 🌐 JavaScript | 📅 2026-12-29 - Web application framework, providing a robust set of features for building single and multi-page, and hybrid web applications.
+* [Nuxt.js](https://github.com/nuxt/nuxt.js) ⭐ 61,190 | 🐛 487 | 🌐 TypeScript | 📅 2027-01-01 - Minimalistic framework for server-rendered Vue.js apps.
+* [Meteor](https://github.com/meteor/meteor) ⭐ 44,774 | 🐛 465 | 🌐 JavaScript | 📅 2026-12-30 - An ultra-simple, database-everywhere, data-on-the-wire, pure-JavaScript web framework. *(You might like [awesome-meteor](https://github.com/Urigo/awesome-meteor) ⭐ 1,406 | 🐛 1 | 📅 2022-03-31)*
+* [Fastify](https://github.com/fastify/fastify) ⭐ 37,578 | 🐛 334 | 🌐 JavaScript | 📅 2027-01-01 - Fast and low overhead web framework.
+* [Koa](https://github.com/koajs/koa) ⭐ 35,734 | 🐛 56 | 🌐 TypeScript | 📅 2027-01-02 - Framework designed by the team behind Express, which aims to be a smaller, more expressive, and more robust foundation for web applications and APIs.
+* [Hono](https://github.com/honojs/hono) ⭐ 33,787 | 🐛 422 | 🌐 TypeScript | 📅 2027-01-01 - Small and fast web framework.
+* [AdonisJs](https://github.com/adonisjs/core) ⭐ 19,211 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-30 - A true MVC framework for Node.js built on solid foundations of Dependency Injection and IoC container.
+* [Feathers](https://github.com/feathersjs/feathers) ⭐ 15,266 | 🐛 97 | 🌐 TypeScript | 📅 2027-01-02 - Microservice framework built in the spirit of Express.
+* [Hapi](https://github.com/hapijs/hapi) ⭐ 14,802 | 🐛 65 | 🌐 JavaScript | 📅 2026-12-21 - Framework for building applications and services.
+* [Restify](https://github.com/restify/node-restify) ⭐ 10,695 | 🐛 136 | 🌐 JavaScript | 📅 2026-10-23 - Enables you to build correct REST web services.
+* [Micro](https://github.com/vercel/micro) ⭐ 10,631 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-20 - Minimalistic microservice framework with an async approach.
+* [TypeGraphQL](https://github.com/MichalLytek/type-graphql) ⭐ 8,091 | 🐛 120 | 🌐 TypeScript | 📅 2027-01-01 - Modern framework for creating GraphQL APIs with TypeScript, using classes and decorators.
+* [Moleculer](https://github.com/moleculerjs/moleculer) ⭐ 6,382 | 🐛 91 | 🌐 JavaScript | 📅 2026-12-08 - Fast & powerful microservices framework.
+* [ThinkJS](https://github.com/thinkjs/thinkjs) ⭐ 5,257 | 🐛 176 | 🌐 JavaScript | 📅 2026-12-15 - Framework with ES2015+ support, WebSockets, REST API.
+* [LoopBack](https://github.com/loopbackio/loopback-next) ⭐ 5,098 | 🐛 356 | 🌐 TypeScript | 📅 2027-01-02 - Powerful framework for creating REST APIs and easily connecting to backend data sources.
+* [seneca](https://github.com/senecajs/seneca) ⭐ 3,954 | 🐛 205 | 🌐 JavaScript | 📅 2027-01-01 - Toolkit for writing microservices.
+* [Ts.ED](https://github.com/tsedio/tsed) ⭐ 3,099 | 🐛 101 | 🌐 TypeScript | 📅 2027-01-01 - Intuitive  TypeScript framework for building server-side apps on top of Express.js or Koa.js.
+* [Tinyhttp](https://github.com/tinyhttp/tinyhttp) ⭐ 2,914 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-25 - Modern and fast Express-like web framework.
+* [ActionHero](https://github.com/actionhero/actionhero) ⭐ 2,411 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-11 - Framework for making reusable & scalable APIs for TCP sockets, WebSockets, and HTTP clients.
+* [Lad](https://github.com/ladjs/lad) ⭐ 2,278 | 🐛 61 | 🌐 JavaScript | 📅 2025-11-29 - Framework made by a former Express TC and Koa member that bundles web, API, job, and proxy servers.
+* [Marble.js](https://github.com/marblejs/marble) ⭐ 2,140 | 🐛 6 | 🌐 TypeScript | 📅 2025-05-03 - Functional reactive framework for building server-side apps, based on TypeScript and RxJS.
 
 ### Documentation
 
-* [Docusaurus](https://github.com/facebook/docusaurus) ⭐ 66,839 | 🐛 464 | 🌐 TypeScript | 📅 2026-12-01 - Documentation website generator that leverages React and Markdown, and comes with translation and versioning features.
-* [JSDoc](https://github.com/jsdoc/jsdoc) ⭐ 15,480 | 🐛 462 | 🌐 JavaScript | 📅 2026-12-02 - API documentation generator similar to JavaDoc or PHPDoc.
-* [documentation.js](https://github.com/documentationjs/documentation) ⭐ 5,791 | 🐛 204 | 🌐 JavaScript | 📅 2025-04-15 - API documentation generator with support for ES2015+ and flow annotation.
-* [Docco](https://github.com/jashkenas/docco) ⭐ 3,567 | 🐛 65 | 🌐 HTML | 📅 2025-11-17 - Documentation generator which produces an HTML document that displays your comments intermingled with your code.
+* [Docusaurus](https://github.com/facebook/docusaurus) ⭐ 67,041 | 🐛 489 | 🌐 TypeScript | 📅 2027-01-01 - Documentation website generator that leverages React and Markdown, and comes with translation and versioning features.
+* [JSDoc](https://github.com/jsdoc/jsdoc) ⭐ 15,475 | 🐛 471 | 🌐 JavaScript | 📅 2026-12-31 - API documentation generator similar to JavaDoc or PHPDoc.
+* [documentation.js](https://github.com/documentationjs/documentation) ⭐ 5,787 | 🐛 204 | 🌐 JavaScript | 📅 2025-04-15 - API documentation generator with support for ES2015+ and flow annotation.
+* [Docco](https://github.com/jashkenas/docco) ⭐ 3,562 | 🐛 65 | 🌐 HTML | 📅 2025-11-17 - Documentation generator which produces an HTML document that displays your comments intermingled with your code.
 
 ### Filesystem
 
-* [chokidar](https://github.com/paulmillr/chokidar) ⭐ 12,281 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30 - Filesystem watcher which stabilizes events from `fs.watch` and `fs.watchFile` as well as using native `fsevents` on macOS.
-* [fs-extra](https://github.com/jprichardson/node-fs-extra) ⭐ 9,595 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-11 - Extra methods for the `fs` module.
-* [globby](https://github.com/sindresorhus/globby) ⭐ 2,738 | 🐛 1 | 🌐 JavaScript | 📅 2026-08-19 - Glob files with support for multiple patterns.
-* [del](https://github.com/sindresorhus/del) ⭐ 1,348 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-08 - Delete files/folders using globs.
-* [fs-jetpack](https://github.com/szwacz/fs-jetpack) ⭐ 785 | 🐛 18 | 🌐 TypeScript | 📅 2024-01-18 - Completely redesigned file system API for convenience in everyday use.
-* [find-up](https://github.com/sindresorhus/find-up) ⭐ 645 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-18 - Find a file by walking up parent directories.
+* [chokidar](https://github.com/paulmillr/chokidar) ⭐ 12,288 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-31 - Filesystem watcher which stabilizes events from `fs.watch` and `fs.watchFile` as well as using native `fsevents` on macOS.
+* [fs-extra](https://github.com/jprichardson/node-fs-extra) ⭐ 9,588 | 🐛 32 | 🌐 JavaScript | 📅 2026-11-11 - Extra methods for the `fs` module.
+* [globby](https://github.com/sindresorhus/globby) ⭐ 2,740 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-10 - Glob files with support for multiple patterns.
+* [del](https://github.com/sindresorhus/del) ⭐ 1,346 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-08 - Delete files/folders using globs.
+* [fs-jetpack](https://github.com/szwacz/fs-jetpack) ⭐ 783 | 🐛 18 | 🌐 TypeScript | 📅 2024-01-18 - Completely redesigned file system API for convenience in everyday use.
+* [find-up](https://github.com/sindresorhus/find-up) ⭐ 646 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-18 - Find a file by walking up parent directories.
 * [filenamify](https://github.com/sindresorhus/filenamify) ⭐ 528 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-20 - Convert a string to a valid filename.
-* [tempy](https://github.com/sindresorhus/tempy) ⭐ 447 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Get a random temporary file or directory path.
-* [proper-lockfile](https://github.com/moxystudio/node-proper-lockfile) ⭐ 287 | 🐛 22 | 🌐 JavaScript | 📅 2023-10-25 - Inter-process and inter-machine lockfile utility.
-* [package-directory](https://github.com/sindresorhus/package-directory) ⭐ 256 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Find the root directory of an npm package.
-* [load-json-file](https://github.com/sindresorhus/load-json-file) ⭐ 250 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Read and parse a JSON file.
-* [write-json-file](https://github.com/sindresorhus/write-json-file) ⭐ 225 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Stringify and write JSON to a file atomically.
-* [filehound](https://github.com/nspragg/filehound) ⭐ 222 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29 - Flexible and fluent interface for searching the file system.
+* [tempy](https://github.com/sindresorhus/tempy) ⭐ 446 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Get a random temporary file or directory path.
+* [proper-lockfile](https://github.com/moxystudio/node-proper-lockfile) ⭐ 285 | 🐛 24 | 🌐 JavaScript | 📅 2023-10-25 - Inter-process and inter-machine lockfile utility.
+* [package-directory](https://github.com/sindresorhus/package-directory) ⭐ 255 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Find the root directory of an npm package.
+* [load-json-file](https://github.com/sindresorhus/load-json-file) ⭐ 249 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Read and parse a JSON file.
+* [write-json-file](https://github.com/sindresorhus/write-json-file) ⭐ 224 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Stringify and write JSON to a file atomically.
+* [filehound](https://github.com/nspragg/filehound) ⭐ 221 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-05 - Flexible and fluent interface for searching the file system.
 * [move-file](https://github.com/sindresorhus/move-file) ⭐ 208 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Move a file, even works across devices.
-* [istextorbinary](https://github.com/bevry/istextorbinary) ⭐ 162 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Check if a file is text or binary.
+* [istextorbinary](https://github.com/bevry/istextorbinary) ⭐ 160 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-22 - Check if a file is text or binary.
 * [fs-write-stream-atomic](https://github.com/npm/fs-write-stream-atomic) ⚠️ Archived - Like `fs.createWriteStream()`, but atomic.
 
 ### Control flow
 
 * Promises
-  * [More…](https://github.com/sindresorhus/promise-fun) ⭐ 5,180 | 🐛 0 | 📅 2024-04-25
-  * [p-map](https://github.com/sindresorhus/p-map) ⭐ 1,522 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-11 - Map over promises concurrently.
+  * [More…](https://github.com/sindresorhus/promise-fun) ⭐ 5,187 | 🐛 0 | 📅 2024-04-25
+  * [p-map](https://github.com/sindresorhus/p-map) ⭐ 1,524 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-05 - Map over promises concurrently.
   * [pify](https://github.com/sindresorhus/pify) ⭐ 1,502 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Promisify a callback-style function.
-  * [delay](https://github.com/sindresorhus/delay) ⭐ 626 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Delay a promise a specified amount of time.
-  * [promise-memoize](https://github.com/nodeca/promise-memoize) ⭐ 62 | 🐛 1 | 🌐 JavaScript | 📅 2018-12-05 - Memoize promise-returning functions, with expire and prefetch.
-  * [valvelet](https://github.com/lpinca/valvelet) ⭐ 38 | 🐛 1 | 🌐 JavaScript | 📅 2023-11-29 - Limit the execution rate of a promise-returning function.
+  * [delay](https://github.com/sindresorhus/delay) ⭐ 624 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Delay a promise a specified amount of time.
+  * [promise-memoize](https://github.com/nodeca/promise-memoize) ⭐ 61 | 🐛 1 | 🌐 JavaScript | 📅 2018-12-05 - Memoize promise-returning functions, with expire and prefetch.
+  * [valvelet](https://github.com/lpinca/valvelet) ⭐ 37 | 🐛 1 | 🌐 JavaScript | 📅 2023-11-29 - Limit the execution rate of a promise-returning function.
 * Observables
-  * [RxJS](https://github.com/ReactiveX/RxJS) ⭐ 31,725 | 🐛 205 | 🌐 TypeScript | 📅 2026-11-19 - Reactive programming.
-  * [More…](https://github.com/sindresorhus/awesome-observables) ⭐ 353 | 🐛 0 | 📅 2021-10-13
+  * [RxJS](https://github.com/ReactiveX/RxJS) ⭐ 31,748 | 🐛 210 | 🌐 TypeScript | 📅 2026-12-29 - Reactive programming.
+  * [More…](https://github.com/sindresorhus/awesome-observables) ⭐ 351 | 🐛 0 | 📅 2021-10-13
   * [observable-to-promise](https://github.com/sindresorhus/observable-to-promise) ⭐ 51 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Convert an Observable to a Promise.
 * Streams
-  * [Highland.js](https://github.com/caolan/highland) ⭐ 3,421 | 🐛 128 | 🌐 JavaScript | 📅 2020-06-18 - Manages synchronous and asynchronous code easily, using nothing more than standard JavaScript and Node-like Streams.
+  * [Highland.js](https://github.com/caolan/highland) ⭐ 3,417 | 🐛 129 | 🌐 JavaScript | 📅 2020-06-18 - Manages synchronous and asynchronous code easily, using nothing more than standard JavaScript and Node-like Streams.
 
 ### Streams
 
-* [readable-stream](https://github.com/nodejs/readable-stream) ⭐ 1,049 | 🐛 18 | 🌐 JavaScript | 📅 2026-10-08 - Mirror of Streams2 and Streams3 implementations in core.
-* [get-stream](https://github.com/sindresorhus/get-stream) ⭐ 364 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Get a stream as a string or buffer.
-* [byline](https://github.com/jahewson/node-byline) ⭐ 324 | 🐛 14 | 🌐 JavaScript | 📅 2019-11-06 - Super-simple line-by-line Stream reader.
-* [multistream](https://github.com/feross/multistream) ⭐ 294 | 🐛 4 | 🌐 JavaScript | 📅 2021-09-08 - Combine multiple streams into a single stream.
-* [pumpify](https://github.com/mafintosh/pumpify) ⭐ 252 | 🐛 4 | 🌐 JavaScript | 📅 2024-06-14 - Combine an array of streams into a single duplex stream.
+* [readable-stream](https://github.com/nodejs/readable-stream) ⭐ 1,049 | 🐛 19 | 🌐 JavaScript | 📅 2026-10-08 - Mirror of Streams2 and Streams3 implementations in core.
+* [get-stream](https://github.com/sindresorhus/get-stream) ⭐ 362 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Get a stream as a string or buffer.
+* [byline](https://github.com/jahewson/node-byline) ⭐ 322 | 🐛 14 | 🌐 JavaScript | 📅 2019-11-06 - Super-simple line-by-line Stream reader.
+* [multistream](https://github.com/feross/multistream) ⭐ 293 | 🐛 4 | 🌐 JavaScript | 📅 2021-09-08 - Combine multiple streams into a single stream.
+* [pumpify](https://github.com/mafintosh/pumpify) ⭐ 251 | 🐛 4 | 🌐 JavaScript | 📅 2024-06-14 - Combine an array of streams into a single duplex stream.
 * [into-stream](https://github.com/sindresorhus/into-stream) ⭐ 213 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Convert a buffer/string/array/object into a stream.
-* [duplexify](https://github.com/mafintosh/duplexify) ⭐ 190 | 🐛 13 | 🌐 JavaScript | 📅 2024-06-14 - Turn a writeable and readable stream into a single streams2 duplex stream.
-* [from2](https://github.com/hughsk/from2) ⭐ 132 | 🐛 10 | 🌐 JavaScript | 📅 2019-06-11 - Convenience wrapper for ReadableStream, inspired by `through2`.
-* [binary-split](https://github.com/maxogden/binary-split) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-07 - Newline (or any delimiter) splitter stream.
-* [through2-concurrent](https://github.com/almost/through2-concurrent) ⭐ 74 | 🐛 5 | 🌐 JavaScript | 📅 2020-08-11 - Transform object streams concurrently.
-* [peek-stream](https://github.com/mafintosh/peek-stream) ⭐ 58 | 🐛 4 | 🌐 JavaScript | 📅 2023-03-31 - Transform stream that lets you peek the first line before deciding how to parse it.
-* [first-chunk-stream](https://github.com/sindresorhus/first-chunk-stream) ⭐ 28 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Transform the first chunk in a stream.
-* [pad-stream](https://github.com/sindresorhus/pad-stream) ⭐ 12 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Pad each line in a stream.
+* [duplexify](https://github.com/mafintosh/duplexify) ⭐ 189 | 🐛 13 | 🌐 JavaScript | 📅 2024-06-14 - Turn a writeable and readable stream into a single streams2 duplex stream.
+* [from2](https://github.com/hughsk/from2) ⭐ 131 | 🐛 10 | 🌐 JavaScript | 📅 2019-06-11 - Convenience wrapper for ReadableStream, inspired by `through2`.
+* [binary-split](https://github.com/maxogden/binary-split) ⭐ 78 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-07 - Newline (or any delimiter) splitter stream.
+* [through2-concurrent](https://github.com/almost/through2-concurrent) ⭐ 73 | 🐛 5 | 🌐 JavaScript | 📅 2020-08-11 - Transform object streams concurrently.
+* [peek-stream](https://github.com/mafintosh/peek-stream) ⭐ 57 | 🐛 4 | 🌐 JavaScript | 📅 2023-03-31 - Transform stream that lets you peek the first line before deciding how to parse it.
+* [first-chunk-stream](https://github.com/sindresorhus/first-chunk-stream) ⭐ 27 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Transform the first chunk in a stream.
+* [pad-stream](https://github.com/sindresorhus/pad-stream) ⭐ 11 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Pad each line in a stream.
 
 ### Real-time
 
-* [Socket.io](https://github.com/socketio/socket.io) ⭐ 63,268 | 🐛 218 | 🌐 TypeScript | 📅 2026-12-01 - Enables real-time bidirectional event-based communication.
-* [µWebSockets](https://github.com/uNetworking/uWebSockets) ⭐ 19,034 | 🐛 61 | 🌐 C++ | 📅 2026-11-21 - Highly scalable WebSocket server & client library.
-* [MQTT.js](https://github.com/mqttjs/MQTT.js) ⭐ 9,135 | 🐛 60 | 🌐 TypeScript | 📅 2026-11-30 - Client for MQTT - Pub-sub based messaging protocol for use on top of TCP/IP.
-* [SocketCluster](https://github.com/SocketCluster/socketcluster) ⭐ 6,200 | 🐛 99 | 🌐 JavaScript | 📅 2026-10-09 - Scalable HTTP + WebSocket engine which can run on multiple CPU cores.
-* [Primus](https://github.com/primus/primus) ⭐ 4,459 | 🐛 50 | 🌐 JavaScript | 📅 2023-11-06 - An abstraction layer for real-time frameworks to prevent module lock-in.
-* [Faye](https://github.com/faye/faye) ⭐ 4,383 | 🐛 24 | 🌐 JavaScript | 📅 2026-11-18 - Real-time client-server message bus, based on Bayeux protocol.
-* [Aedes](https://github.com/moscajs/aedes) ⭐ 1,981 | 🐛 105 | 🌐 JavaScript | 📅 2026-12-02 - Barebone MQTT server that can run on any stream server.
-* [rpc-websockets](https://github.com/elpheria/rpc-websockets) ⭐ 627 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-26 - JSON-RPC 2.0 implementation over WebSockets.
+* [Socket.io](https://github.com/socketio/socket.io) ⭐ 63,303 | 🐛 274 | 🌐 TypeScript | 📅 2026-12-18 - Enables real-time bidirectional event-based communication.
+* [µWebSockets](https://github.com/uNetworking/uWebSockets) ⭐ 19,038 | 🐛 80 | 🌐 C++ | 📅 2026-12-29 - Highly scalable WebSocket server & client library.
+* [MQTT.js](https://github.com/mqttjs/MQTT.js) ⭐ 9,138 | 🐛 70 | 🌐 TypeScript | 📅 2026-12-23 - Client for MQTT - Pub-sub based messaging protocol for use on top of TCP/IP.
+* [SocketCluster](https://github.com/SocketCluster/socketcluster) ⭐ 6,200 | 🐛 100 | 🌐 JavaScript | 📅 2026-12-03 - Scalable HTTP + WebSocket engine which can run on multiple CPU cores.
+* [Primus](https://github.com/primus/primus) ⭐ 4,455 | 🐛 50 | 🌐 JavaScript | 📅 2023-11-06 - An abstraction layer for real-time frameworks to prevent module lock-in.
+* [Faye](https://github.com/faye/faye) ⭐ 4,380 | 🐛 24 | 🌐 JavaScript | 📅 2026-12-14 - Real-time client-server message bus, based on Bayeux protocol.
+* [Aedes](https://github.com/moscajs/aedes) ⭐ 1,983 | 🐛 115 | 🌐 JavaScript | 📅 2027-01-01 - Barebone MQTT server that can run on any stream server.
+* [rpc-websockets](https://github.com/elpheria/rpc-websockets) ⭐ 626 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-31 - JSON-RPC 2.0 implementation over WebSockets.
 * [deepstream.io](https://github.com/deepstreamIO/deepstream.io-client-js) ⭐ 307 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-21 - Scalable real-time microservice framework.
-* [Kalm](https://github.com/kalm/kalm.js) ⭐ 220 | 🐛 4 | 🌐 TypeScript | 📅 2026-04-14 - Low-level socket router and middleware framework.
+* [Kalm](https://github.com/kalm/kalm.js) ⭐ 219 | 🐛 4 | 🌐 TypeScript | 📅 2027-01-01 - Low-level socket router and middleware framework.
 
 ### Image
 
-* [sharp](https://github.com/lovell/sharp) ⭐ 32,891 | 🐛 122 | 🌐 JavaScript | 📅 2026-12-02 - The fastest module for resizing JPEG, PNG, WebP and TIFF images.
-* [jimp](https://github.com/oliver-moran/jimp) ⭐ 14,716 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Image processing in pure JavaScript.
-* [qrcode](https://github.com/soldair/node-qrcode) ⭐ 8,195 | 🐛 128 | 🌐 JavaScript | 📅 2024-08-23 - QR code and bar code generator.
-* [pica](https://github.com/nodeca/pica) ⭐ 4,163 | 🐛 7 | 🌐 TypeScript | 📅 2026-08-15 - High quality & fast resize (lanczos3) in pure JS. Alternative to canvas drawImage(), when no pixelation allowed.
-* [lwip](https://github.com/EyalAr/lwip) ⭐ 2,352 | 🐛 123 | 🌐 C | 📅 2022-04-19 - Lightweight image processor which does not require ImageMagick.
-* [ImageScript](https://github.com/matmen/ImageScript) ⭐ 692 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Image processing in JavaScript, utilizing WebAssembly for performance.
+* [sharp](https://github.com/lovell/sharp) ⭐ 32,979 | 🐛 124 | 🌐 JavaScript | 📅 2027-01-01 - The fastest module for resizing JPEG, PNG, WebP and TIFF images.
+* [jimp](https://github.com/oliver-moran/jimp) ⭐ 14,729 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-31 - Image processing in pure JavaScript.
+* [qrcode](https://github.com/soldair/node-qrcode) ⭐ 8,199 | 🐛 136 | 🌐 JavaScript | 📅 2024-08-23 - QR code and bar code generator.
+* [pica](https://github.com/nodeca/pica) ⭐ 4,165 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-16 - High quality & fast resize (lanczos3) in pure JS. Alternative to canvas drawImage(), when no pixelation allowed.
+* [lwip](https://github.com/EyalAr/lwip) ⭐ 2,350 | 🐛 123 | 🌐 C | 📅 2022-04-19 - Lightweight image processor which does not require ImageMagick.
+* [ImageScript](https://github.com/matmen/ImageScript) ⭐ 700 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-30 - Image processing in JavaScript, utilizing WebAssembly for performance.
 * [image-dimensions](https://github.com/sindresorhus/image-dimensions) ⭐ 612 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Get the dimensions of an image.
-* [image-type](https://github.com/sindresorhus/image-type) ⭐ 426 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-23 - Detect the type of an image.
+* [image-type](https://github.com/sindresorhus/image-type) ⭐ 424 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-23 - Detect the type of an image.
 
 ### Text
 
-* [nanoid](https://github.com/ai/nanoid) ⭐ 27,153 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-25 - Tiny, secure, URL-friendly, unique string ID generator.
-* [i18next](https://github.com/i18next/i18next) ⭐ 8,673 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Internationalization framework.
-* [StegCloak](https://github.com/kurolabs/stegcloak) ⭐ 3,940 | 🐛 14 | 🌐 JavaScript | 📅 2024-10-01 - Conceal secrets within strings, in plain sight.
-* [he](https://github.com/mathiasbynens/he) ⭐ 3,617 | 🐛 26 | 🌐 JavaScript | 📅 2026-11-07 - HTML entity encoder/decoder.
-* [iconv-lite](https://github.com/ashtuchkin/iconv-lite) ⭐ 3,191 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-01 - Convert character encodings.
-* [i18n-node](https://github.com/mashpie/i18n-node) ⭐ 3,114 | 🐛 84 | 🌐 JavaScript | 📅 2026-09-02 - Simple translation module with dynamic JSON storage.
-* [camelcase](https://github.com/sindresorhus/camelcase) ⭐ 703 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-12 - Convert a dash/dot/underscore/space separated string to camelCase: foo-bar → fooBar.
-* [escape-string-regexp](https://github.com/sindresorhus/escape-string-regexp) ⭐ 600 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Escape RegExp special characters.
+* [nanoid](https://github.com/ai/nanoid) ⭐ 27,147 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-16 - Tiny, secure, URL-friendly, unique string ID generator.
+* [i18next](https://github.com/i18next/i18next) ⭐ 8,678 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-25 - Internationalization framework.
+* [StegCloak](https://github.com/kurolabs/stegcloak) ⭐ 3,962 | 🐛 14 | 🌐 JavaScript | 📅 2024-10-01 - Conceal secrets within strings, in plain sight.
+* [he](https://github.com/mathiasbynens/he) ⭐ 3,618 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-07 - HTML entity encoder/decoder.
+* [iconv-lite](https://github.com/ashtuchkin/iconv-lite) ⭐ 3,189 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-30 - Convert character encodings.
+* [i18n-node](https://github.com/mashpie/i18n-node) ⭐ 3,113 | 🐛 89 | 🌐 JavaScript | 📅 2026-12-14 - Simple translation module with dynamic JSON storage.
+* [camelcase](https://github.com/sindresorhus/camelcase) ⭐ 702 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-17 - Convert a dash/dot/underscore/space separated string to camelCase: foo-bar → fooBar.
+* [escape-string-regexp](https://github.com/sindresorhus/escape-string-regexp) ⭐ 601 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Escape RegExp special characters.
 * [matcher](https://github.com/sindresorhus/matcher) ⭐ 541 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-26 - Simple wildcard matching.
 * [babelfish](https://github.com/nodeca/babelfish) ⭐ 261 | 🐛 1 | 🌐 JavaScript | 📅 2023-06-19 - i18n with very easy syntax for plurals.
-* [detect-indent](https://github.com/sindresorhus/detect-indent) ⭐ 199 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Detect the indentation of code.
-* [string-length](https://github.com/sindresorhus/string-length) ⭐ 174 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-25 - Get the real length of a string - by correctly counting astral symbols and ignoring ansi escape codes.
-* [strip-indent](https://github.com/sindresorhus/strip-indent) ⭐ 152 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Strip leading whitespace from every line in a string.
-* [indent-string](https://github.com/sindresorhus/indent-string) ⭐ 118 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-15 - Indent each line in a string.
-* [unhomoglyph](https://github.com/nodeca/unhomoglyph) ⭐ 44 | 🐛 0 | 🌐 JavaScript | 📅 2020-05-18 - Normalize visually similar unicode characters.
-* [splice-string](https://github.com/sindresorhus/splice-string) ⭐ 24 | 🐛 0 | 🌐 JavaScript | 📅 2021-04-15 - Remove or replace part of a string like `Array#splice`.
+* [detect-indent](https://github.com/sindresorhus/detect-indent) ⭐ 198 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-16 - Detect the indentation of code.
+* [string-length](https://github.com/sindresorhus/string-length) ⭐ 173 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-25 - Get the real length of a string - by correctly counting astral symbols and ignoring ansi escape codes.
+* [strip-indent](https://github.com/sindresorhus/strip-indent) ⭐ 150 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Strip leading whitespace from every line in a string.
+* [indent-string](https://github.com/sindresorhus/indent-string) ⭐ 117 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-15 - Indent each line in a string.
+* [unhomoglyph](https://github.com/nodeca/unhomoglyph) ⭐ 43 | 🐛 0 | 🌐 JavaScript | 📅 2020-05-18 - Normalize visually similar unicode characters.
+* [splice-string](https://github.com/sindresorhus/splice-string) ⭐ 23 | 🐛 0 | 🌐 JavaScript | 📅 2021-04-15 - Remove or replace part of a string like `Array#splice`.
 
 ### Number
 
-* [round-to](https://github.com/sindresorhus/round-to) ⭐ 162 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-29 - Round a number to a specific number of decimal places: `1.234` → `1.2`.
-* [unique-random](https://github.com/sindresorhus/unique-random) ⭐ 119 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Generate random numbers that are consecutively unique.
-* [random-int](https://github.com/sindresorhus/random-int) ⭐ 92 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-15 - Generate a random integer.
-* [random-float](https://github.com/sindresorhus/random-float) ⭐ 37 | 🐛 0 | 🌐 JavaScript | 📅 2021-04-18 - Generate a random float.
+* [round-to](https://github.com/sindresorhus/round-to) ⭐ 161 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-16 - Round a number to a specific number of decimal places: `1.234` → `1.2`.
+* [unique-random](https://github.com/sindresorhus/unique-random) ⭐ 118 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Generate random numbers that are consecutively unique.
+* [random-int](https://github.com/sindresorhus/random-int) ⭐ 90 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-15 - Generate a random integer.
+* [random-float](https://github.com/sindresorhus/random-float) ⭐ 36 | 🐛 0 | 🌐 JavaScript | 📅 2021-04-18 - Generate a random float.
 
 ### Math
 
-* [mathjs](https://github.com/josdejong/mathjs) ⭐ 15,111 | 🐛 274 | 🌐 JavaScript | 📅 2026-11-23 - An extensive math library.
-* [ndarray](https://github.com/scijs/ndarray) ⭐ 1,247 | 🐛 24 | 🌐 JavaScript | 📅 2026-08-26 - Multidimensional arrays.
-* [algebra](https://github.com/fibo/algebra) ⭐ 107 | 🐛 1 | 🌐 TypeScript | 📅 2025-06-30 - Algebraic structures.
-* [multimath](https://github.com/nodeca/multimath) ⭐ 74 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-17 - Core to create fast image math in WebAssembly and JS.
-* [math-clamp](https://github.com/sindresorhus/math-clamp) ⭐ 17 | 🐛 0 | 🌐 JavaScript | 📅 2025-07-12 - Clamp a number.
+* [mathjs](https://github.com/josdejong/mathjs) ⭐ 15,118 | 🐛 285 | 🌐 JavaScript | 📅 2026-12-10 - An extensive math library.
+* [ndarray](https://github.com/scijs/ndarray) ⭐ 1,248 | 🐛 22 | 🌐 JavaScript | 📅 2026-12-03 - Multidimensional arrays.
+* [algebra](https://github.com/fibo/algebra) ⭐ 106 | 🐛 1 | 🌐 TypeScript | 📅 2025-06-30 - Algebraic structures.
+* [multimath](https://github.com/nodeca/multimath) ⭐ 73 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-17 - Core to create fast image math in WebAssembly and JS.
+* [math-clamp](https://github.com/sindresorhus/math-clamp) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2025-07-12 - Clamp a number.
 
 ### Date
 
-* [Day.js](https://github.com/iamkun/dayjs) ⭐ 48,632 | 🐛 1,483 | 🌐 JavaScript | 📅 2026-11-06 - Immutable date library alternative to Moment.js.
-* [date-fns](https://github.com/date-fns/date-fns) ⭐ 36,658 | 🐛 1,180 | 🌐 TypeScript | 📅 2026-10-26 - Modern date utility.
-* [Luxon](https://github.com/moment/luxon) ⭐ 16,462 | 🐛 233 | 🌐 JavaScript | 📅 2026-08-09 - Library for working with dates and times.
-* [dateformat](https://github.com/felixge/node-dateformat) ⭐ 1,290 | 🐛 19 | 🌐 JavaScript | 📅 2026-10-24 - Date formatting.
+* [Day.js](https://github.com/iamkun/dayjs) ⭐ 48,610 | 🐛 1,524 | 🌐 JavaScript | 📅 2026-12-30 - Immutable date library alternative to Moment.js.
+* [date-fns](https://github.com/date-fns/date-fns) ⭐ 36,681 | 🐛 1,404 | 🌐 TypeScript | 📅 2026-10-26 - Modern date utility.
+* [Luxon](https://github.com/moment/luxon) ⭐ 16,456 | 🐛 275 | 🌐 JavaScript | 📅 2026-08-09 - Library for working with dates and times.
+* [dateformat](https://github.com/felixge/node-dateformat) ⭐ 1,289 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-24 - Date formatting.
 * [cctz](https://github.com/floatdrop/node-cctz) ⚠️ Archived - Fast parsing, formatting, and timezone conversion for dates.
-* [tz-format](https://github.com/samverschueren/tz-format) ⭐ 12 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-06 - Format a date with timezone: `2015-11-30T10:40:35+01:00`.
+* [tz-format](https://github.com/samverschueren/tz-format) ⭐ 11 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-06 - Format a date with timezone: `2015-11-30T10:40:35+01:00`.
 
 ### URL
 
-* [speakingurl](https://github.com/pid/speakingurl) ⭐ 1,116 | 🐛 32 | 🌐 JavaScript | 📅 2024-03-15 - Generate a slug from a string with transliteration.
+* [speakingurl](https://github.com/pid/speakingurl) ⭐ 1,114 | 🐛 32 | 🌐 JavaScript | 📅 2024-03-15 - Generate a slug from a string with transliteration.
 * [normalize-url](https://github.com/sindresorhus/normalize-url) ⭐ 886 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-14 - Normalize a URL.
-* [linkify-it](https://github.com/markdown-it/linkify-it) ⭐ 740 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-22 - Link patterns detector with full unicode support.
-* [url-pattern](https://github.com/snd/url-pattern) ⭐ 586 | 🐛 13 | 🌐 CoffeeScript | 📅 2020-08-06 - Easier than regex string matching patterns for URLs and other strings.
-* [humanize-url](https://github.com/sindresorhus/humanize-url) ⭐ 254 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Humanize a URL: <https://sindresorhus.com> → sindresorhus.com.
-* [url-unshort](https://github.com/nodeca/url-unshort) ⭐ 116 | 🐛 1 | 🌐 JavaScript | 📅 2023-06-19 - Expand shortened URLs.
-* [embedza](https://github.com/nodeca/embedza) ⭐ 66 | 🐛 3 | 🌐 JavaScript | 📅 2023-06-19 - Create HTML snippets/embeds from URLs using info from oEmbed, Open Graph, meta tags.
+* [linkify-it](https://github.com/markdown-it/linkify-it) ⭐ 740 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-28 - Link patterns detector with full unicode support.
+* [url-pattern](https://github.com/snd/url-pattern) ⭐ 584 | 🐛 13 | 🌐 CoffeeScript | 📅 2020-08-06 - Easier than regex string matching patterns for URLs and other strings.
+* [humanize-url](https://github.com/sindresorhus/humanize-url) ⭐ 252 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Humanize a URL: <https://sindresorhus.com> → sindresorhus.com.
+* [url-unshort](https://github.com/nodeca/url-unshort) ⭐ 115 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - Expand shortened URLs.
+* [embedza](https://github.com/nodeca/embedza) ⭐ 65 | 🐛 1 | 🌐 JavaScript | 📅 2027-01-01 - Create HTML snippets/embeds from URLs using info from oEmbed, Open Graph, meta tags.
 
 ### Data validation
 
-* [zod](https://github.com/colinhacks/zod) ⭐ 44,578 | 🐛 136 | 🌐 TypeScript | 📅 2026-12-02 - TypeScript-first schema validation with static type inference.
-* [yup](https://github.com/jquense/yup) ⭐ 23,644 | 🐛 275 | 🌐 TypeScript | 📅 2026-12-03 - Object schema validation.
-* [joi](https://github.com/sideway/joi) ⭐ 21,166 | 🐛 217 | 🌐 JavaScript | 📅 2026-11-04 - Object schema description language and validator for JavaScript objects.
-* [ajv](https://github.com/ajv-validator/ajv) ⭐ 14,892 | 🐛 413 | 🌐 TypeScript | 📅 2026-09-06 - The fastest JSON Schema validator. Supports v5, v6 and v7 proposals.
-* [Superstruct](https://github.com/ianstormtaylor/superstruct) ⭐ 7,122 | 🐛 111 | 🌐 TypeScript | 📅 2024-10-01 - Simple and composable way to validate data in JavaScript (and TypeScript).
+* [zod](https://github.com/colinhacks/zod) ⭐ 44,818 | 🐛 194 | 🌐 TypeScript | 📅 2027-01-02 - TypeScript-first schema validation with static type inference.
+* [yup](https://github.com/jquense/yup) ⭐ 23,642 | 🐛 307 | 🌐 TypeScript | 📅 2027-01-02 - Object schema validation.
+* [joi](https://github.com/sideway/joi) ⭐ 21,154 | 🐛 222 | 🌐 JavaScript | 📅 2026-11-04 - Object schema description language and validator for JavaScript objects.
+* [ajv](https://github.com/ajv-validator/ajv) ⭐ 14,919 | 🐛 420 | 🌐 TypeScript | 📅 2027-01-02 - The fastest JSON Schema validator. Supports v5, v6 and v7 proposals.
+* [Superstruct](https://github.com/ianstormtaylor/superstruct) ⭐ 7,114 | 🐛 127 | 🌐 TypeScript | 📅 2024-10-01 - Simple and composable way to validate data in JavaScript (and TypeScript).
 * [is-my-json-valid](https://github.com/mafintosh/is-my-json-valid) ⭐ 963 | 🐛 55 | 🌐 JavaScript | 📅 2026-08-25 - JSON Schema validator that uses code generation to be extremely fast.
-* [schema-inspector](https://github.com/schema-inspector/schema-inspector) ⭐ 503 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-05 - JSON API sanitization and validation.
-* [property-validator](https://github.com/nettofarah/property-validator) ⭐ 158 | 🐛 3 | 🌐 JavaScript | 📅 2019-12-04 - Easy property validation for Express.
+* [schema-inspector](https://github.com/schema-inspector/schema-inspector) ⭐ 502 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-05 - JSON API sanitization and validation.
+* [property-validator](https://github.com/nettofarah/property-validator) ⭐ 157 | 🐛 3 | 🌐 JavaScript | 📅 2019-12-04 - Easy property validation for Express.
 
 ### Parsing
 
-* [markdown-it](https://github.com/markdown-it/markdown-it) ⭐ 22,079 | 🐛 20 | 🌐 TypeScript | 📅 2026-10-23 - Markdown parser with 100% CommonMark support, extensions and syntax plugins.
-* [remark](https://github.com/remarkjs/remark) ⭐ 9,052 | 🐛 10 | 🌐 JavaScript | 📅 2026-09-27 - Markdown processor powered by plugins.
-* [@parcel/css](https://github.com/parcel-bundler/parcel-css) ⭐ 7,742 | 🐛 384 | 🌐 Rust | 📅 2026-11-30 - A CSS parser, transformer, and minifier written in Rust.
-* [js-yaml](https://github.com/nodeca/js-yaml) ⭐ 6,639 | 🐛 10 | 🌐 TypeScript | 📅 2026-10-27 - Very fast YAML parser.
-* [URI.js](https://github.com/medialize/URI.js) ⭐ 6,215 | 🐛 105 | 🌐 JavaScript | 📅 2023-08-27 - URL mutation.
+* [markdown-it](https://github.com/markdown-it/markdown-it) ⭐ 22,105 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-30 - Markdown parser with 100% CommonMark support, extensions and syntax plugins.
+* [remark](https://github.com/remarkjs/remark) ⭐ 9,059 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-27 - Markdown processor powered by plugins.
+* [@parcel/css](https://github.com/parcel-bundler/parcel-css) ⭐ 7,768 | 🐛 441 | 🌐 Rust | 📅 2026-12-30 - A CSS parser, transformer, and minifier written in Rust.
+* [js-yaml](https://github.com/nodeca/js-yaml) ⭐ 6,644 | 🐛 4 | 🌐 TypeScript | 📅 2027-01-01 - Very fast YAML parser.
+* [URI.js](https://github.com/medialize/URI.js) ⭐ 6,207 | 🐛 105 | 🌐 JavaScript | 📅 2023-08-27 - URL mutation.
 * [x-ray](https://github.com/matthewmueller/x-ray) ⭐ 5,897 | 🐛 74 | 🌐 JavaScript | 📅 2026-08-31 - Web scraping utility.
-* [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) ⭐ 4,956 | 🐛 259 | 🌐 CoffeeScript | 📅 2026-04-30 - XML to JavaScript object converter.
-* [PEG.js](https://github.com/pegjs/pegjs) ⭐ 4,900 | 🐛 117 | 🌐 JavaScript | 📅 2021-11-08 - Simple parser generator that produces fast parsers with excellent error reporting.
-* [Jison](https://github.com/zaach/jison) ⭐ 4,376 | 🐛 162 | 🌐 JavaScript | 📅 2022-10-14 - Friendly JavaScript parser generator. It shares genes with Bison, Yacc and family.
-* [parse5](https://github.com/inikulin/parse5) ⭐ 3,947 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-30 - Fast full-featured spec compliant HTML parser.
-* [nearley](https://github.com/kach/nearley) ⭐ 3,737 | 🐛 205 | 🌐 JavaScript | 📅 2024-11-14 - Simple, fast, powerful parsing for JavaScript.
-* [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) ⭐ 3,151 | 🐛 49 | 🌐 JavaScript | 📅 2026-12-01 - Validate and parse XML.
-* [Chevrotain](https://github.com/Chevrotain/chevrotain) ⭐ 2,821 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-28 - Very fast and feature rich parser building toolkit for JavaScript.
+* [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) ⭐ 4,955 | 🐛 260 | 🌐 CoffeeScript | 📅 2026-04-30 - XML to JavaScript object converter.
+* [PEG.js](https://github.com/pegjs/pegjs) ⭐ 4,896 | 🐛 117 | 🌐 JavaScript | 📅 2021-11-08 - Simple parser generator that produces fast parsers with excellent error reporting.
+* [Jison](https://github.com/zaach/jison) ⭐ 4,373 | 🐛 163 | 🌐 JavaScript | 📅 2022-10-14 - Friendly JavaScript parser generator. It shares genes with Bison, Yacc and family.
+* [parse5](https://github.com/inikulin/parse5) ⭐ 3,956 | 🐛 48 | 🌐 TypeScript | 📅 2027-01-02 - Fast full-featured spec compliant HTML parser.
+* [nearley](https://github.com/kach/nearley) ⭐ 3,736 | 🐛 205 | 🌐 JavaScript | 📅 2024-11-14 - Simple, fast, powerful parsing for JavaScript.
+* [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) ⭐ 3,153 | 🐛 54 | 🌐 JavaScript | 📅 2027-01-01 - Validate and parse XML.
+* [Chevrotain](https://github.com/Chevrotain/chevrotain) ⭐ 2,828 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-29 - Very fast and feature rich parser building toolkit for JavaScript.
 * [JSONStream](https://github.com/dominictarr/JSONStream) ⚠️ Archived - Streaming JSON.parse and stringify.
-* [csv-parser](https://github.com/mafintosh/csv-parser) ⭐ 1,505 | 🐛 68 | 🌐 JavaScript | 📅 2026-05-07 - Streaming CSV parser that aims to be faster than everyone else.
-* [google-libphonenumber](https://github.com/ruimarinho/google-libphonenumber) ⭐ 1,491 | 🐛 21 | 🌐 JavaScript | 📅 2026-10-26 - Parse, format, store and validate phone numbers.
-* [xlsx-populate](https://github.com/dtjohnson/xlsx-populate) ⭐ 1,000 | 🐛 156 | 🌐 JavaScript | 📅 2024-03-12 - Read/write Excel XLSX.
-* [strip-json-comments](https://github.com/sindresorhus/strip-json-comments) ⭐ 631 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-14 - Strip comments from JSON.
-* [ref](https://github.com/TooTallNate/ref) ⭐ 454 | 🐛 30 | 🌐 JavaScript | 📅 2023-08-08 - Read/write structured binary data in Buffers.
-* [parse-json](https://github.com/sindresorhus/parse-json) ⭐ 374 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-18 - Parse JSON with more helpful errors.
-* [neat-csv](https://github.com/sindresorhus/neat-csv) ⭐ 327 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Fast CSV parser. Callback interface for the above.
-* [Stylecow](https://github.com/stylecow/stylecow) ⭐ 164 | 🐛 2 | 🌐 JavaScript | 📅 2020-02-28 - Parse, manipulate and convert modern CSS to make it compatible with all browsers. Extensible with plugins.
-* [binary-extract](https://github.com/juliangruber/binary-extract) ⭐ 153 | 🐛 0 | 🌐 JavaScript | 📅 2018-02-10 - Extract a value from a buffer of JSON without parsing the whole thing.
-* [strip-css-comments](https://github.com/sindresorhus/strip-css-comments) ⭐ 123 | 🐛 0 | 🌐 CSS | 📅 2026-09-18 - Strip comments from CSS.
+* [csv-parser](https://github.com/mafintosh/csv-parser) ⭐ 1,501 | 🐛 73 | 🌐 JavaScript | 📅 2026-05-07 - Streaming CSV parser that aims to be faster than everyone else.
+* [google-libphonenumber](https://github.com/ruimarinho/google-libphonenumber) ⭐ 1,489 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-30 - Parse, format, store and validate phone numbers.
+* [xlsx-populate](https://github.com/dtjohnson/xlsx-populate) ⭐ 997 | 🐛 156 | 🌐 JavaScript | 📅 2024-03-12 - Read/write Excel XLSX.
+* [strip-json-comments](https://github.com/sindresorhus/strip-json-comments) ⭐ 630 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-14 - Strip comments from JSON.
+* [ref](https://github.com/TooTallNate/ref) ⭐ 452 | 🐛 30 | 🌐 JavaScript | 📅 2023-08-08 - Read/write structured binary data in Buffers.
+* [parse-json](https://github.com/sindresorhus/parse-json) ⭐ 373 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-18 - Parse JSON with more helpful errors.
+* [neat-csv](https://github.com/sindresorhus/neat-csv) ⭐ 326 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Fast CSV parser. Callback interface for the above.
+* [Stylecow](https://github.com/stylecow/stylecow) ⭐ 163 | 🐛 2 | 🌐 JavaScript | 📅 2020-02-28 - Parse, manipulate and convert modern CSS to make it compatible with all browsers. Extensible with plugins.
+* [binary-extract](https://github.com/juliangruber/binary-extract) ⭐ 152 | 🐛 0 | 🌐 JavaScript | 📅 2018-02-10 - Extract a value from a buffer of JSON without parsing the whole thing.
+* [strip-css-comments](https://github.com/sindresorhus/strip-css-comments) ⭐ 122 | 🐛 0 | 🌐 CSS | 📅 2026-09-18 - Strip comments from CSS.
 
 ### Humanize
 
-* [ms](https://github.com/vercel/ms) ⭐ 5,569 | 🐛 45 | 🌐 TypeScript | 📅 2026-05-20 - Tiny millisecond conversion utility.
-* [pretty-error](https://github.com/AriaMinaei/pretty-error) ⭐ 1,525 | 🐛 27 | 🌐 CoffeeScript | 📅 2024-06-16 - Errors with less clutter.
-* [pretty-bytes](https://github.com/sindresorhus/pretty-bytes) ⭐ 1,320 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-26 - Convert bytes to a human readable string: `1337` → `1.34 kB`.
-* [pretty-ms](https://github.com/sindresorhus/pretty-ms) ⭐ 1,219 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-14 - Convert milliseconds to a human readable string: `1337000000` → `15d 11h 23m 20s`.
-* [read-art](https://github.com/Tjatse/node-readability) ⭐ 346 | 🐛 6 | 🌐 JavaScript | 📅 2018-08-01 - Extract readable content from any page.
+* [ms](https://github.com/vercel/ms) ⭐ 5,574 | 🐛 49 | 🌐 TypeScript | 📅 2026-05-20 - Tiny millisecond conversion utility.
+* [pretty-error](https://github.com/AriaMinaei/pretty-error) ⭐ 1,523 | 🐛 27 | 🌐 CoffeeScript | 📅 2024-06-16 - Errors with less clutter.
+* [pretty-bytes](https://github.com/sindresorhus/pretty-bytes) ⭐ 1,317 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-26 - Convert bytes to a human readable string: `1337` → `1.34 kB`.
+* [pretty-ms](https://github.com/sindresorhus/pretty-ms) ⭐ 1,217 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-14 - Convert milliseconds to a human readable string: `1337000000` → `15d 11h 23m 20s`.
+* [read-art](https://github.com/Tjatse/node-readability) ⭐ 345 | 🐛 6 | 🌐 JavaScript | 📅 2018-08-01 - Extract readable content from any page.
 
 ### Compression
 
-* [pako](https://github.com/nodeca/pako) ⭐ 6,142 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-26 - High speed zlib port to pure js (deflate, inflate, gzip).
-* [Archiver](https://github.com/archiverjs/node-archiver) ⭐ 2,983 | 🐛 177 | 🌐 JavaScript | 📅 2026-12-02 - Streaming interface for archive generation, supporting ZIP and TAR.
-* [yauzl](https://github.com/thejoshwolfe/yauzl) ⭐ 834 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-07 - Unzip.
-* [tar-stream](https://github.com/mafintosh/tar-stream) ⭐ 438 | 🐛 37 | 🌐 JavaScript | 📅 2026-11-23 - Streaming tar parser and generator. Also see [tar-fs](https://github.com/mafintosh/tar-fs) ⭐ 384 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-23.
-* [yazl](https://github.com/thejoshwolfe/yazl) ⭐ 392 | 🐛 22 | 🌐 JavaScript | 📅 2026-03-14 - Zip.
+* [pako](https://github.com/nodeca/pako) ⭐ 6,156 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-16 - High speed zlib port to pure js (deflate, inflate, gzip).
+* [Archiver](https://github.com/archiverjs/node-archiver) ⭐ 2,982 | 🐛 181 | 🌐 JavaScript | 📅 2026-12-30 - Streaming interface for archive generation, supporting ZIP and TAR.
+* [yauzl](https://github.com/thejoshwolfe/yauzl) ⭐ 835 | 🐛 19 | 🌐 JavaScript | 📅 2026-06-07 - Unzip.
+* [tar-stream](https://github.com/mafintosh/tar-stream) ⭐ 439 | 🐛 40 | 🌐 JavaScript | 📅 2026-12-23 - Streaming tar parser and generator. Also see [tar-fs](https://github.com/mafintosh/tar-fs) ⭐ 384 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-23.
+* [yazl](https://github.com/thejoshwolfe/yazl) ⭐ 392 | 🐛 25 | 🌐 JavaScript | 📅 2026-03-14 - Zip.
 
 ### Network
 
 * [get-port](https://github.com/sindresorhus/get-port) ⭐ 930 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-18 - Get an available port.
-* [netcat](https://github.com/roccomuso/netcat) ⭐ 437 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-13 - Netcat port in pure JS.
-* [getmac](https://github.com/bevry/getmac) ⭐ 360 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - Get the computer MAC address.
-* [DHCP](https://github.com/infusion/node-dhcp) ⭐ 313 | 🐛 8 | 🌐 TypeScript | 📅 2026-09-07 - DHCP client and server.
-* [ipify](https://github.com/sindresorhus/ipify) ⭐ 284 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-15 - Get your public IP address.
+* [netcat](https://github.com/roccomuso/netcat) ⭐ 436 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-13 - Netcat port in pure JS.
+* [getmac](https://github.com/bevry/getmac) ⭐ 359 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-22 - Get the computer MAC address.
+* [DHCP](https://github.com/infusion/node-dhcp) ⭐ 311 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-05 - DHCP client and server.
+* [ipify](https://github.com/sindresorhus/ipify) ⭐ 283 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-15 - Get your public IP address.
 
 ### Database
 
 * Drivers
-  * [MySQL](https://github.com/mysqljs/mysql) ⭐ 18,612 | 🐛 178 | 🌐 JavaScript | 📅 2024-06-25 - MySQL client.
-  * [Redis](https://github.com/luin/ioredis) ⭐ 15,369 | 🐛 153 | 🌐 TypeScript | 📅 2026-12-02 - Redis client.
-  * [PostgreSQL](https://github.com/brianc/node-postgres) ⭐ 13,249 | 🐛 595 | 🌐 JavaScript | 📅 2026-10-23 - PostgreSQL client. Pure JavaScript and native libpq bindings.
-  * [MongoDB](https://github.com/mongodb/node-mongodb-native) ⭐ 10,179 | 🐛 38 | 🌐 TypeScript | 📅 2026-12-02 - MongoDB driver.
+  * [MySQL](https://github.com/mysqljs/mysql) ⭐ 18,596 | 🐛 180 | 🌐 JavaScript | 📅 2024-06-25 - MySQL client.
+  * [Redis](https://github.com/luin/ioredis) ⭐ 15,377 | 🐛 173 | 🌐 TypeScript | 📅 2026-12-31 - Redis client.
+  * [PostgreSQL](https://github.com/brianc/node-postgres) ⭐ 13,270 | 🐛 634 | 🌐 JavaScript | 📅 2026-12-28 - PostgreSQL client. Pure JavaScript and native libpq bindings.
+  * [MongoDB](https://github.com/mongodb/node-mongodb-native) ⭐ 10,178 | 🐛 36 | 🌐 TypeScript | 📅 2027-01-01 - MongoDB driver.
   * [LevelUP](https://github.com/Level/levelup) ⚠️ Archived - LevelDB.
-  * [couchdb-nano](https://github.com/apache/couchdb-nano) ⭐ 693 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-03 - CouchDB client.
-  * [Couchbase](https://github.com/couchbase/couchnode) ⭐ 460 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 - Couchbase client.
-  * [Aerospike](https://github.com/aerospike/aerospike-client-nodejs) ⭐ 206 | 🐛 61 | 🌐 JavaScript | 📅 2026-12-02 - Aerospike client.
+  * [couchdb-nano](https://github.com/apache/couchdb-nano) ⭐ 692 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-03 - CouchDB client.
+  * [Couchbase](https://github.com/couchbase/couchnode) ⭐ 459 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-16 - Couchbase client.
+  * [Aerospike](https://github.com/aerospike/aerospike-client-nodejs) ⭐ 204 | 🐛 64 | 🌐 TypeScript | 📅 2026-12-31 - Aerospike client.
 * ODM / ORM
-  * [Prisma](https://github.com/prisma/prisma) ⭐ 47,815 | 🐛 2,755 | 🌐 TypeScript | 📅 2026-12-03 - Modern database access (ORM alternative). Auto-generated and type-safe query builder in TypeScript. Supports PostgreSQL, MySQL & SQLite.
-  * [TypeORM](https://github.com/typeorm/typeorm) ⭐ 36,689 | 🐛 785 | 🌐 TypeScript | 📅 2026-12-02 - ORM for PostgreSQL, MariaDB, MySQL, SQLite, and more.
-  * [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) ⭐ 36,525 | 🐛 2,102 | 🌐 TypeScript | 📅 2026-12-03 - TypeScript ORM that supports various databases such as PostgreSQL.
-  * [Sequelize](https://github.com/sequelize/sequelize) ⭐ 30,353 | 🐛 1,137 | 🌐 TypeScript | 📅 2026-12-01 - Multi-dialect ORM. Supports PostgreSQL, SQLite, MySQL, and more.
-  * [Mongoose](https://github.com/Automattic/mongoose) ⭐ 27,456 | 🐛 213 | 🌐 JavaScript | 📅 2026-12-03 - Elegant MongoDB object modeling.
-  * [MikroORM](https://github.com/mikro-orm/mikro-orm) ⭐ 9,282 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-02 - TypeScript ORM based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, PostgreSQL, MySQL and SQLite.
-  * [Objection.js](https://github.com/Vincit/objection.js) ⭐ 7,333 | 🐛 135 | 🌐 JavaScript | 📅 2026-06-23 - Lightweight ORM built on the SQL query builder Knex.
-  * [Bookshelf](https://github.com/bookshelf/bookshelf) ⭐ 6,342 | 🐛 237 | 🌐 JavaScript | 📅 2024-08-10 - ORM for PostgreSQL, MySQL and SQLite3 in the style of Backbone.js.
-  * [Waterline](https://github.com/balderdashy/waterline) ⭐ 5,379 | 🐛 33 | 🌐 JavaScript | 📅 2022-12-11 - Datastore-agnostic tool that dramatically simplifies interaction with one or more databases.
-  * [slonik](https://github.com/gajus/slonik) ⭐ 4,941 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20 - PostgreSQL client with strict types, detailed logging and assertions.
-  * [pg-promise](https://github.com/vitaly-t/pg-promise) ⭐ 3,547 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - PostgreSQL framework for native SQL using promises.
+  * [Prisma](https://github.com/prisma/prisma) ⭐ 47,815 | 🐛 2,068 | 🌐 TypeScript | 📅 2027-01-02 - Modern database access (ORM alternative). Auto-generated and type-safe query builder in TypeScript. Supports PostgreSQL, MySQL & SQLite.
+  * [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) ⭐ 36,851 | 🐛 2,121 | 🌐 TypeScript | 📅 2026-12-31 - TypeScript ORM that supports various databases such as PostgreSQL.
+  * [TypeORM](https://github.com/typeorm/typeorm) ⭐ 36,723 | 🐛 882 | 🌐 TypeScript | 📅 2026-12-31 - ORM for PostgreSQL, MariaDB, MySQL, SQLite, and more.
+  * [Sequelize](https://github.com/sequelize/sequelize) ⭐ 30,378 | 🐛 1,187 | 🌐 TypeScript | 📅 2027-01-02 - Multi-dialect ORM. Supports PostgreSQL, SQLite, MySQL, and more.
+  * [Mongoose](https://github.com/Automattic/mongoose) ⭐ 27,438 | 🐛 344 | 🌐 JavaScript | 📅 2027-01-01 - Elegant MongoDB object modeling.
+  * [MikroORM](https://github.com/mikro-orm/mikro-orm) ⭐ 9,301 | 🐛 15 | 🌐 TypeScript | 📅 2027-01-01 - TypeScript ORM based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, PostgreSQL, MySQL and SQLite.
+  * [Objection.js](https://github.com/Vincit/objection.js) ⭐ 7,331 | 🐛 135 | 🌐 JavaScript | 📅 2026-06-23 - Lightweight ORM built on the SQL query builder Knex.
+  * [Bookshelf](https://github.com/bookshelf/bookshelf) ⭐ 6,336 | 🐛 237 | 🌐 JavaScript | 📅 2024-08-10 - ORM for PostgreSQL, MySQL and SQLite3 in the style of Backbone.js.
+  * [Waterline](https://github.com/balderdashy/waterline) ⭐ 5,375 | 🐛 32 | 🌐 JavaScript | 📅 2022-12-11 - Datastore-agnostic tool that dramatically simplifies interaction with one or more databases.
+  * [slonik](https://github.com/gajus/slonik) ⭐ 4,940 | 🐛 1 | 🌐 TypeScript | 📅 2027-01-02 - PostgreSQL client with strict types, detailed logging and assertions.
+  * [pg-promise](https://github.com/vitaly-t/pg-promise) ⭐ 3,546 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - PostgreSQL framework for native SQL using promises.
   * [OpenRecord](https://github.com/PhilWaldmann/openrecord) ⚠️ Archived - ORM for PostgreSQL, MySQL, SQLite3 and RESTful datastores. Similar to ActiveRecord.
 * Query builder
-  * [Knex](https://github.com/knex/knex) ⭐ 20,335 | 🐛 787 | 🌐 JavaScript | 📅 2026-06-26 - Query builder for PostgreSQL, MySQL and SQLite3, designed to be flexible, portable, and fun to use.
+  * [Knex](https://github.com/knex/knex) ⭐ 20,323 | 🐛 858 | 🌐 JavaScript | 📅 2026-06-26 - Query builder for PostgreSQL, MySQL and SQLite3, designed to be flexible, portable, and fun to use.
 * Other
-  * [Lowdb](https://github.com/typicode/lowdb) ⭐ 22,577 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Small JavaScript database powered by Lodash.
-  * [NeDB](https://github.com/louischatriot/nedb) ⭐ 13,527 | 🐛 208 | 🌐 JavaScript | 📅 2025-05-15 - Embedded persistent database written in JavaScript.
-  * [Keyv](https://github.com/jaredwray/keyv) ⭐ 3,218 | 🐛 4 | 🌐 HTML | 📅 2026-12-02 - Simple key-value storage with support for multiple backends.
-  * [pg-mem](https://github.com/oguimbal/pg-mem) ⭐ 2,375 | 🐛 208 | 🌐 TypeScript | 📅 2026-02-26 - In-memory PostgreSQL instance for your tests.
-  * [@databases](https://github.com/ForbesLindesay/atdatabases) ⭐ 634 | 🐛 67 | 🌐 TypeScript | 📅 2026-09-29 - Query PostgreSQL, MySQL and SQLite3 with plain SQL without risking SQL injection.
-  * [Mongo Seeding](https://github.com/pkosiec/mongo-seeding) ⭐ 559 | 🐛 5 | 🌐 TypeScript | 📅 2025-04-24 - Populate MongoDB databases with JavaScript and JSON files.
-  * [Finale](https://github.com/tommybananas/finale) ⭐ 186 | 🐛 24 | 🌐 JavaScript | 📅 2024-04-11 - RESTful endpoint generator for your Sequelize models.
-  * [database-js](https://github.com/mlaanderson/database-js) ⭐ 80 | 🐛 3 | 🌐 JavaScript | 📅 2026-06-21 - Wrapper for multiple databases with a JDBC-like connection.
+  * [Lowdb](https://github.com/typicode/lowdb) ⭐ 22,571 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-14 - Small JavaScript database powered by Lodash.
+  * [NeDB](https://github.com/louischatriot/nedb) ⭐ 13,520 | 🐛 211 | 🌐 JavaScript | 📅 2025-05-15 - Embedded persistent database written in JavaScript.
+  * [Keyv](https://github.com/jaredwray/keyv) ⭐ 3,219 | 🐛 3 | 🌐 HTML | 📅 2027-01-02 - Simple key-value storage with support for multiple backends.
+  * [pg-mem](https://github.com/oguimbal/pg-mem) ⭐ 2,377 | 🐛 208 | 🌐 TypeScript | 📅 2026-02-26 - In-memory PostgreSQL instance for your tests.
+  * [@databases](https://github.com/ForbesLindesay/atdatabases) ⭐ 635 | 🐛 70 | 🌐 TypeScript | 📅 2026-12-17 - Query PostgreSQL, MySQL and SQLite3 with plain SQL without risking SQL injection.
+  * [Mongo Seeding](https://github.com/pkosiec/mongo-seeding) ⭐ 558 | 🐛 6 | 🌐 TypeScript | 📅 2025-04-24 - Populate MongoDB databases with JavaScript and JSON files.
+  * [Finale](https://github.com/tommybananas/finale) ⭐ 185 | 🐛 24 | 🌐 JavaScript | 📅 2024-04-11 - RESTful endpoint generator for your Sequelize models.
+  * [database-js](https://github.com/mlaanderson/database-js) ⭐ 79 | 🐛 3 | 🌐 JavaScript | 📅 2026-06-21 - Wrapper for multiple databases with a JDBC-like connection.
 
 ### Testing
 
-* [Playwright](https://github.com/microsoft/playwright) ⭐ 101,629 | 🐛 56 | 🌐 TypeScript | 📅 2026-12-03 - Headless Chromium, WebKit, and Firefox with a single API.
-* [Puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 95,932 | 🐛 187 | 🌐 TypeScript | 📅 2026-12-02 - Headless Chrome.
-* [Jest](https://github.com/facebook/jest) ⭐ 45,481 | 🐛 291 | 🌐 TypeScript | 📅 2026-12-02 - Painless JavaScript testing.
-* [Mocha](https://github.com/mochajs/mocha) ⭐ 22,908 | 🐛 254 | 🌐 JavaScript | 📅 2026-12-02 - Feature-rich test framework making asynchronous testing simple and fun.
-* [AVA](https://github.com/avajs/ava) ⭐ 20,822 | 🐛 59 | 🌐 JavaScript | 📅 2026-11-29 - Futuristic test runner.
-* [Vitest](https://github.com/vitest-dev/vitest) ⭐ 17,611 | 🐛 432 | 🌐 TypeScript | 📅 2026-12-02 - Fast unit test framework powered by Vite.
-* [Nock](https://github.com/nock/nock) ⭐ 13,148 | 🐛 92 | 🌐 JavaScript | 📅 2026-12-03 - HTTP mocking and expectations.
-* [Nightwatch](https://github.com/nightwatchjs/nightwatch) ⭐ 11,955 | 🐛 337 | 🌐 JavaScript | 📅 2026-05-25 - Automated UI testing framework based on Selenium WebDriver.
-* [WebdriverIO](https://github.com/webdriverio/webdriverio) ⭐ 9,892 | 🐛 299 | 🌐 TypeScript | 📅 2026-12-02 - Automated testing based on the WebDriver protocol.
-* [TestCafe](https://github.com/DevExpress/testcafe) ⭐ 9,892 | 🐛 20 | 🌐 JavaScript | 📅 2026-12-02 - Automated browser testing.
-* [Sinon.JS](https://github.com/sinonjs/sinon) ⭐ 9,749 | 🐛 35 | 🌐 JavaScript | 📅 2026-12-01 - Test spies, stubs and mocks.
-* [axe-core](https://github.com/dequelabs/axe-core) ⭐ 7,958 | 🐛 506 | 🌐 HTML | 📅 2026-12-02 - Accessibility engine for automated Web UI testing.
-* [tape](https://github.com/substack/tape) ⭐ 5,799 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-18 - TAP-producing test harness.
-* [nyc](https://github.com/istanbuljs/nyc) ⭐ 5,761 | 🐛 206 | 🌐 JavaScript | 📅 2026-05-17 - Code coverage tool built on istanbul that works with subprocesses.
-* [intern](https://github.com/theintern/intern) ⭐ 4,339 | 🐛 142 | 🌐 TypeScript | 📅 2023-03-14 - Code testing stack.
-* [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) ⭐ 4,256 | 🐛 177 | 🌐 JavaScript | 📅 2026-12-02 - End-to-end testing.
-* [power-assert](https://github.com/power-assert-js/power-assert) ⭐ 2,805 | 🐛 43 | 🌐 JavaScript | 📅 2023-01-07 - Provides descriptive assertion messages through the standard assert interface.
+* [Playwright](https://github.com/microsoft/playwright) ⭐ 104,186 | 🐛 55 | 🌐 TypeScript | 📅 2027-01-02 - Headless Chromium, WebKit, and Firefox with a single API.
+* [Puppeteer](https://github.com/puppeteer/puppeteer) ⭐ 96,031 | 🐛 237 | 🌐 TypeScript | 📅 2026-12-31 - Headless Chrome.
+* [Jest](https://github.com/facebook/jest) ⭐ 45,463 | 🐛 253 | 🌐 TypeScript | 📅 2027-01-02 - Painless JavaScript testing.
+* [Mocha](https://github.com/mochajs/mocha) ⭐ 22,901 | 🐛 259 | 🌐 JavaScript | 📅 2027-01-01 - Feature-rich test framework making asynchronous testing simple and fun.
+* [AVA](https://github.com/avajs/ava) ⭐ 20,820 | 🐛 71 | 🌐 JavaScript | 📅 2027-01-02 - Futuristic test runner.
+* [Vitest](https://github.com/vitest-dev/vitest) ⭐ 17,710 | 🐛 441 | 🌐 TypeScript | 📅 2027-01-01 - Fast unit test framework powered by Vite.
+* [Nock](https://github.com/nock/nock) ⭐ 13,140 | 🐛 91 | 🌐 JavaScript | 📅 2026-12-22 - HTTP mocking and expectations.
+* [Nightwatch](https://github.com/nightwatchjs/nightwatch) ⭐ 11,951 | 🐛 355 | 🌐 JavaScript | 📅 2026-05-25 - Automated UI testing framework based on Selenium WebDriver.
+* [WebdriverIO](https://github.com/webdriverio/webdriverio) ⭐ 9,917 | 🐛 292 | 🌐 TypeScript | 📅 2027-01-02 - Automated testing based on the WebDriver protocol.
+* [TestCafe](https://github.com/DevExpress/testcafe) ⭐ 9,890 | 🐛 23 | 🌐 JavaScript | 📅 2026-12-29 - Automated browser testing.
+* [Sinon.JS](https://github.com/sinonjs/sinon) ⭐ 9,740 | 🐛 66 | 🌐 JavaScript | 📅 2027-01-01 - Test spies, stubs and mocks.
+* [axe-core](https://github.com/dequelabs/axe-core) ⭐ 8,111 | 🐛 548 | 🌐 HTML | 📅 2027-01-01 - Accessibility engine for automated Web UI testing.
+* [tape](https://github.com/substack/tape) ⭐ 5,796 | 🐛 9 | 🌐 JavaScript | 📅 2027-01-02 - TAP-producing test harness.
+* [nyc](https://github.com/istanbuljs/nyc) ⭐ 5,756 | 🐛 207 | 🌐 JavaScript | 📅 2026-05-17 - Code coverage tool built on istanbul that works with subprocesses.
+* [intern](https://github.com/theintern/intern) ⭐ 4,335 | 🐛 142 | 🌐 TypeScript | 📅 2023-03-14 - Code testing stack.
+* [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) ⭐ 4,253 | 🐛 161 | 🌐 JavaScript | 📅 2026-12-31 - End-to-end testing.
+* [power-assert](https://github.com/power-assert-js/power-assert) ⭐ 2,802 | 🐛 43 | 🌐 JavaScript | 📅 2023-01-07 - Provides descriptive assertion messages through the standard assert interface.
 * [toxy](https://github.com/h2non/toxy) ⚠️ Archived - Hackable HTTP proxy to simulate failure scenarios and network conditions.
-* [testcontainers-node](https://github.com/testcontainers/testcontainers-node) ⭐ 2,652 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-30 - Provides lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.
-* [loadtest](https://github.com/alexfernandez/loadtest) ⭐ 2,630 | 🐛 0 | 🌐 JavaScript | 📅 2026-01-13 - Run load tests for your web application, with an API for automation.
-* [tap](https://github.com/tapjs/node-tap) ⭐ 2,428 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-05 - TAP test framework.
-* [trevor](https://github.com/vadimdemedes/trevor) ⭐ 2,097 | 🐛 12 | 🌐 JavaScript | 📅 2019-11-23 - Run tests against multiple versions of Node.js without switching versions manually or pushing to Travis CI.
-* [abstruse](https://github.com/bleenco/abstruse) ⭐ 963 | 🐛 36 | 🌐 Go | 📅 2026-09-04 - Continuous Integration server.
-* [nve](https://github.com/ehmicky/nve) ⭐ 714 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-30 - Run any command on multiple versions of Node.js locally.
-* [Mochify](https://github.com/mantoni/mochify.js) ⭐ 348 | 🐛 13 | 🌐 JavaScript | 📅 2023-12-24 - TDD with Browserify, Mocha, PhantomJS and WebDriver.
-* [testen](https://github.com/egoist/testen) ⭐ 172 | 🐛 3 | 🌐 JavaScript | 📅 2021-12-25 - Run tests for multiple versions of Node.js locally with NVM.
-* [hook-std](https://github.com/sindresorhus/hook-std) ⭐ 56 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Hook and modify stdout/stderr.
-* [navit](https://github.com/nodeca/navit) ⭐ 48 | 🐛 3 | 🌐 JavaScript | 📅 2021-12-08 - PhantomJS / SlimerJS wrapper to simplify browser test scripting.
+* [testcontainers-node](https://github.com/testcontainers/testcontainers-node) ⭐ 2,677 | 🐛 75 | 🌐 TypeScript | 📅 2026-12-30 - Provides lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.
+* [loadtest](https://github.com/alexfernandez/loadtest) ⭐ 2,626 | 🐛 0 | 🌐 JavaScript | 📅 2026-01-13 - Run load tests for your web application, with an API for automation.
+* [tap](https://github.com/tapjs/node-tap) ⭐ 2,426 | 🐛 33 | 🌐 JavaScript | 📅 2026-12-15 - TAP test framework.
+* [trevor](https://github.com/vadimdemedes/trevor) ⭐ 2,096 | 🐛 12 | 🌐 JavaScript | 📅 2019-11-23 - Run tests against multiple versions of Node.js without switching versions manually or pushing to Travis CI.
+* [abstruse](https://github.com/bleenco/abstruse) ⭐ 962 | 🐛 36 | 🌐 Go | 📅 2026-09-04 - Continuous Integration server.
+* [nve](https://github.com/ehmicky/nve) ⭐ 714 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-31 - Run any command on multiple versions of Node.js locally.
+* [Mochify](https://github.com/mantoni/mochify.js) ⭐ 347 | 🐛 13 | 🌐 JavaScript | 📅 2023-12-24 - TDD with Browserify, Mocha, PhantomJS and WebDriver.
+* [testen](https://github.com/egoist/testen) ⭐ 171 | 🐛 3 | 🌐 JavaScript | 📅 2021-12-25 - Run tests for multiple versions of Node.js locally with NVM.
+* [hook-std](https://github.com/sindresorhus/hook-std) ⭐ 55 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Hook and modify stdout/stderr.
+* [navit](https://github.com/nodeca/navit) ⭐ 47 | 🐛 3 | 🌐 JavaScript | 📅 2021-12-08 - PhantomJS / SlimerJS wrapper to simplify browser test scripting.
 
 ### Security
 
-* [rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) ⭐ 3,608 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-29 - Brute-force and DDoS attack protection.
-* [themis](https://github.com/cossacklabs/themis) ⭐ 1,985 | 🐛 31 | 🌐 C | 📅 2026-04-24 - Multilanguage framework for making typical encryption schemes easy to use: data at rest, authenticated data exchange, transport protection, authentication, and so on.
-* [crypto-hash](https://github.com/sindresorhus/crypto-hash) ⭐ 648 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-14 - Async non-blocking hashing.
-* [upash](https://github.com/simonepri/upash) ⭐ 542 | 🐛 7 | 🌐 JavaScript | 📅 2021-04-28 - Unified API for all password hashing algorithms.
+* [rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) ⭐ 3,615 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-27 - Brute-force and DDoS attack protection.
+* [themis](https://github.com/cossacklabs/themis) ⭐ 1,986 | 🐛 31 | 🌐 C | 📅 2026-04-24 - Multilanguage framework for making typical encryption schemes easy to use: data at rest, authenticated data exchange, transport protection, authentication, and so on.
+* [crypto-hash](https://github.com/sindresorhus/crypto-hash) ⭐ 647 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-14 - Async non-blocking hashing.
+* [upash](https://github.com/simonepri/upash) ⭐ 540 | 🐛 7 | 🌐 JavaScript | 📅 2021-04-28 - Unified API for all password hashing algorithms.
 * [jose-simple](https://github.com/davesag/jose-simple) ⚠️ Archived - Encryption and decryption of data using the JOSE (JSON Object Signing and Encryption) standard.
 * [GuardRails](https://github.com/apps/guardrails) - GitHub app that provides security feedback in pull requests.
 
@@ -631,165 +631,165 @@
 
 ### Minifiers
 
-* [UglifyJS2](https://github.com/mishoo/UglifyJS) ⭐ 13,367 | 🐛 49 | 🌐 JavaScript | 📅 2024-11-22 - JavaScript minifier.
-* [imagemin](https://github.com/imagemin/imagemin) ⭐ 5,717 | 🐛 81 | 🌐 JavaScript | 📅 2025-03-07 - Image minifier.
-* [babel-minify](https://github.com/babel/minify) ⭐ 4,364 | 🐛 201 | 🌐 JavaScript | 📅 2024-06-01 - ES2015+ aware minifier based on the Babel toolchain.
-* [clean-css](https://github.com/clean-css/clean-css) ⭐ 4,197 | 🐛 47 | 🌐 JavaScript | 📅 2024-10-18 - CSS minifier.
-* [minimize](https://github.com/Swaagie/minimize) ⭐ 161 | 🐛 27 | 🌐 JavaScript | 📅 2020-05-23 - HTML minifier.
+* [UglifyJS2](https://github.com/mishoo/UglifyJS) ⭐ 13,360 | 🐛 52 | 🌐 JavaScript | 📅 2024-11-22 - JavaScript minifier.
+* [imagemin](https://github.com/imagemin/imagemin) ⭐ 5,714 | 🐛 81 | 🌐 JavaScript | 📅 2025-03-07 - Image minifier.
+* [babel-minify](https://github.com/babel/minify) ⭐ 4,360 | 🐛 201 | 🌐 JavaScript | 📅 2024-06-01 - ES2015+ aware minifier based on the Babel toolchain.
+* [clean-css](https://github.com/clean-css/clean-css) ⭐ 4,193 | 🐛 64 | 🌐 JavaScript | 📅 2026-12-21 - CSS minifier.
+* [minimize](https://github.com/Swaagie/minimize) ⭐ 160 | 🐛 27 | 🌐 JavaScript | 📅 2020-05-23 - HTML minifier.
 
 ### Authentication
 
-* [Passport](https://github.com/jaredhanson/passport) ⭐ 23,515 | 🐛 400 | 🌐 JavaScript | 📅 2024-08-16 - Simple, unobtrusive authentication.
-* [Grant](https://github.com/simov/grant) ⭐ 4,164 | 🐛 44 | 🌐 JavaScript | 📅 2025-02-04 - OAuth providers for Express, Koa, Hapi, Fastify, AWS Lambda, Azure, Google Cloud, Vercel, and many more.
+* [Passport](https://github.com/jaredhanson/passport) ⭐ 23,505 | 🐛 401 | 🌐 JavaScript | 📅 2024-08-16 - Simple, unobtrusive authentication.
+* [Grant](https://github.com/simov/grant) ⭐ 4,162 | 🐛 45 | 🌐 JavaScript | 📅 2025-02-04 - OAuth providers for Express, Koa, Hapi, Fastify, AWS Lambda, Azure, Google Cloud, Vercel, and many more.
 
 ### Authorization
 
-* [CASL](https://github.com/stalniy/casl) ⭐ 7,127 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-02 - Isomorphic authorization for UI and API.
-* [node-casbin](https://github.com/casbin/node-casbin) ⭐ 2,926 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-26 - Authorization library that supports access control models like ACL, RBAC and ABAC.
+* [CASL](https://github.com/stalniy/casl) ⭐ 7,146 | 🐛 22 | 🌐 TypeScript | 📅 2027-01-01 - Isomorphic authorization for UI and API.
+* [node-casbin](https://github.com/casbin/node-casbin) ⭐ 2,932 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-31 - Authorization library that supports access control models like ACL, RBAC and ABAC.
 
 ### Email
 
-* [MJML](https://github.com/mjmlio/mjml) ⭐ 18,313 | 🐛 62 | 🌐 JavaScript | 📅 2026-12-02 - Markup language designed to reduce the pain of creating responsive emails.
-* [Nodemailer](https://github.com/nodemailer/nodemailer) ⭐ 17,721 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - The fastest way to handle email.
-* [email-templates](https://github.com/forwardemail/email-templates) ⭐ 3,744 | 🐛 2 | 🌐 JavaScript | 📅 2026-08-27 - Create, preview, and send custom email templates.
-* [emailjs](https://github.com/eleith/emailjs) ⭐ 2,207 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Send text/HTML emails with attachments to any SMTP server.
-* [Forward Email](https://github.com/forwardemail/forwardemail.net) ⭐ 1,733 | 🐛 31 | 🌐 JavaScript | 📅 2026-12-03 - Open-source and self-hostable email service.
+* [MJML](https://github.com/mjmlio/mjml) ⭐ 18,333 | 🐛 73 | 🌐 JavaScript | 📅 2026-12-29 - Markup language designed to reduce the pain of creating responsive emails.
+* [Nodemailer](https://github.com/nodemailer/nodemailer) ⭐ 17,727 | 🐛 7 | 🌐 TypeScript | 📅 2027-01-01 - The fastest way to handle email.
+* [email-templates](https://github.com/forwardemail/email-templates) ⭐ 3,742 | 🐛 2 | 🌐 JavaScript | 📅 2026-08-27 - Create, preview, and send custom email templates.
+* [emailjs](https://github.com/eleith/emailjs) ⭐ 2,207 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-30 - Send text/HTML emails with attachments to any SMTP server.
+* [Forward Email](https://github.com/forwardemail/forwardemail.net) ⭐ 1,749 | 🐛 32 | 🌐 JavaScript | 📅 2027-01-01 - Open-source and self-hostable email service.
 
 ### Job queues
 
-* [bull](https://github.com/OptimalBits/bull) ⭐ 16,271 | 🐛 148 | 🌐 JavaScript | 📅 2026-12-01 - Persistent job and message queue.
-* [agenda](https://github.com/agenda/agenda) ⭐ 9,719 | 🐛 18 | 🌐 HTML | 📅 2026-11-13 - MongoDB-backed job scheduling.
-* [bullmq](https://github.com/taskforcesh/bullmq) ⭐ 9,655 | 🐛 483 | 🌐 TypeScript | 📅 2026-12-02 - Persistent job and message queue.
-* [bee-queue](https://github.com/bee-queue/bee-queue) ⭐ 4,039 | 🐛 48 | 🌐 JavaScript | 📅 2026-10-29 - High-performance Redis-backed job queue.
-* [bree](https://github.com/breejs/bree) ⭐ 3,300 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-17 - Job task scheduler with worker threads, cron, date, and human syntax support.
-* [graphile-worker](https://github.com/graphile/worker) ⭐ 2,460 | 🐛 53 | 🌐 TypeScript | 📅 2026-12-02 - High performance PostgreSQL job queue.
-* [sqs-consumer](https://github.com/bbc/sqs-consumer) ⭐ 1,909 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-24 - Build Amazon Simple Queue Service (SQS) based apps without the boilerplate.
-* [rsmq](https://github.com/smrchy/rsmq) ⭐ 1,827 | 🐛 25 | 🌐 JavaScript | 📅 2026-07-29 - Redis-backed message queue.
-* [node-resque](https://github.com/actionhero/node-resque) ⭐ 1,415 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-02 - Redis-backed job queue.
-* [RedisSMQ](https://github.com/weyoss/redis-smq) ⭐ 672 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - Simple high-performance Redis message queue with real-time monitoring.
-* [better-queue](https://github.com/diamondio/better-queue) ⭐ 551 | 🐛 28 | 🌐 JavaScript | 📅 2024-06-22 - Simple and efficient job queue when you cannot use Redis.
-* [idoit](https://github.com/nodeca/idoit) ⭐ 78 | 🐛 2 | 🌐 JavaScript | 📅 2023-06-19 - Redis-backed job queue engine with advanced job control.
+* [bull](https://github.com/OptimalBits/bull) ⭐ 16,261 | 🐛 154 | 🌐 JavaScript | 📅 2026-12-31 - Persistent job and message queue.
+* [bullmq](https://github.com/taskforcesh/bullmq) ⭐ 9,721 | 🐛 556 | 🌐 TypeScript | 📅 2027-01-02 - Persistent job and message queue.
+* [agenda](https://github.com/agenda/agenda) ⭐ 9,717 | 🐛 39 | 🌐 HTML | 📅 2026-12-29 - MongoDB-backed job scheduling.
+* [bee-queue](https://github.com/bee-queue/bee-queue) ⭐ 4,031 | 🐛 51 | 🌐 JavaScript | 📅 2026-12-23 - High-performance Redis-backed job queue.
+* [bree](https://github.com/breejs/bree) ⭐ 3,303 | 🐛 36 | 🌐 JavaScript | 📅 2026-02-17 - Job task scheduler with worker threads, cron, date, and human syntax support.
+* [graphile-worker](https://github.com/graphile/worker) ⭐ 2,477 | 🐛 52 | 🌐 TypeScript | 📅 2026-12-18 - High performance PostgreSQL job queue.
+* [sqs-consumer](https://github.com/bbc/sqs-consumer) ⭐ 1,904 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-24 - Build Amazon Simple Queue Service (SQS) based apps without the boilerplate.
+* [rsmq](https://github.com/smrchy/rsmq) ⭐ 1,825 | 🐛 25 | 🌐 JavaScript | 📅 2026-07-29 - Redis-backed message queue.
+* [node-resque](https://github.com/actionhero/node-resque) ⭐ 1,415 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-02 - Redis-backed job queue.
+* [RedisSMQ](https://github.com/weyoss/redis-smq) ⭐ 672 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-03 - Simple high-performance Redis message queue with real-time monitoring.
+* [better-queue](https://github.com/diamondio/better-queue) ⭐ 550 | 🐛 28 | 🌐 JavaScript | 📅 2024-06-22 - Simple and efficient job queue when you cannot use Redis.
+* [idoit](https://github.com/nodeca/idoit) ⭐ 77 | 🐛 2 | 🌐 JavaScript | 📅 2023-06-19 - Redis-backed job queue engine with advanced job control.
 
 ### Node.js management
 
-* [nvm for Windows](https://github.com/coreybutler/nvm-windows) ⭐ 48,292 | 🐛 1 | 🌐 Inno Setup | 📅 2026-12-02 - Version management for Windows.
-* [fnm](https://github.com/Schniz/fnm) ⭐ 27,570 | 🐛 264 | 🌐 Rust | 📅 2026-10-26 - Cross-platform Node.js version manager built in Rust.
-* [n](https://github.com/tj/n) ⭐ 19,520 | 🐛 1 | 🌐 Shell | 📅 2026-11-18 - Node.js version management.
-* [nodenv](https://github.com/nodenv/nodenv) ⭐ 2,420 | 🐛 10 | 🌐 Shell | 📅 2026-11-30 - Version manager that is similar to Ruby's rbenv. It supports auto version switching.
-* [nodeenv](https://github.com/ekalinin/nodeenv) ⭐ 1,797 | 🐛 18 | 🌐 Python | 📅 2026-11-27 - Node.js virtual environment compatible to Python's virtualenv.
-* [nave](https://github.com/isaacs/nave) ⭐ 1,636 | 🐛 5 | 🌐 Shell | 📅 2026-01-23 - Virtual Environments for Node.js.
+* [nvm for Windows](https://github.com/coreybutler/nvm-windows) ⭐ 48,406 | 🐛 10 | 🌐 Inno Setup | 📅 2026-12-29 - Version management for Windows.
+* [fnm](https://github.com/Schniz/fnm) ⭐ 27,753 | 🐛 270 | 🌐 Rust | 📅 2026-12-28 - Cross-platform Node.js version manager built in Rust.
+* [n](https://github.com/tj/n) ⭐ 19,512 | 🐛 1 | 🌐 Shell | 📅 2026-12-23 - Node.js version management.
+* [nodenv](https://github.com/nodenv/nodenv) ⭐ 2,417 | 🐛 3 | 🌐 Shell | 📅 2026-12-31 - Version manager that is similar to Ruby's rbenv. It supports auto version switching.
+* [nodeenv](https://github.com/ekalinin/nodeenv) ⭐ 1,798 | 🐛 32 | 🌐 Python | 📅 2026-12-11 - Node.js virtual environment compatible to Python's virtualenv.
+* [nave](https://github.com/isaacs/nave) ⭐ 1,634 | 🐛 5 | 🌐 Shell | 📅 2026-12-17 - Virtual Environments for Node.js.
 
 ### Cross-platform integration
 
-* [Neon](https://github.com/neon-bindings/neon) ⭐ 8,429 | 🐛 133 | 🌐 Rust | 📅 2026-11-23 - Rust bindings for writing safe and fast native Node.js modules.
-* [napi-rs](https://github.com/napi-rs/napi-rs) ⭐ 8,119 | 🐛 280 | 🌐 Rust | 📅 2026-12-02 - Framework for building compiled Node.js add-ons in Rust via Node-API.
-* [Edge.js](https://github.com/agracio/edge-js) ⭐ 840 | 🐛 1 | 🌐 C++ | 📅 2026-11-03 - Run .NET and Node.js code in the same process on Windows, macOS, and Linux.
-* [DotNetJS](https://github.com/Elringus/DotNetJS) ⭐ 799 | 🐛 2 | 🌐 C# | 📅 2026-06-11 - Consume .NET libraries in Node.js using this .NET interoperability layer.
+* [Neon](https://github.com/neon-bindings/neon) ⭐ 8,431 | 🐛 136 | 🌐 Rust | 📅 2026-12-19 - Rust bindings for writing safe and fast native Node.js modules.
+* [napi-rs](https://github.com/napi-rs/napi-rs) ⭐ 8,182 | 🐛 291 | 🌐 Rust | 📅 2027-01-02 - Framework for building compiled Node.js add-ons in Rust via Node-API.
+* [Edge.js](https://github.com/agracio/edge-js) ⭐ 840 | 🐛 1 | 🌐 C++ | 📅 2026-12-12 - Run .NET and Node.js code in the same process on Windows, macOS, and Linux.
+* [DotNetJS](https://github.com/Elringus/DotNetJS) ⭐ 797 | 🐛 2 | 🌐 C# | 📅 2026-12-06 - Consume .NET libraries in Node.js using this .NET interoperability layer.
 
 ### Natural language processing
 
-* [natural](https://github.com/NaturalNode/natural) ⭐ 10,884 | 🐛 90 | 🌐 JavaScript | 📅 2026-10-26 - Natural language facility.
-* [nlp.js](https://github.com/axa-group/nlp.js) ⭐ 6,585 | 🐛 115 | 🌐 JavaScript | 📅 2025-01-09 - Building bots, with entity extraction, sentiment analysis, automatic language identification, and more.
-* [franc](https://github.com/wooorm/franc) ⭐ 4,425 | 🐛 7 | 🌐 JavaScript | 📅 2024-06-12 - Detect the language of text.
-* [retext](https://github.com/retextjs/retext) ⭐ 2,433 | 🐛 0 | 🌐 JavaScript | 📅 2025-02-04 - An extensible natural language system.
-* [leven](https://github.com/sindresorhus/leven) ⭐ 737 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-26 - Measure the difference between two strings using the Levenshtein distance algorithm.
+* [natural](https://github.com/NaturalNode/natural) ⭐ 10,873 | 🐛 111 | 🌐 JavaScript | 📅 2026-10-26 - Natural language facility.
+* [nlp.js](https://github.com/axa-group/nlp.js) ⭐ 6,581 | 🐛 115 | 🌐 JavaScript | 📅 2025-01-09 - Building bots, with entity extraction, sentiment analysis, automatic language identification, and more.
+* [franc](https://github.com/wooorm/franc) ⭐ 4,428 | 🐛 8 | 🌐 JavaScript | 📅 2024-06-12 - Detect the language of text.
+* [retext](https://github.com/retextjs/retext) ⭐ 2,435 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-27 - An extensible natural language system.
+* [leven](https://github.com/sindresorhus/leven) ⭐ 735 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-26 - Measure the difference between two strings using the Levenshtein distance algorithm.
 
 ### Process management
 
-* [PM2](https://github.com/Unitech/pm2) ⭐ 43,344 | 🐛 1,082 | 🌐 JavaScript | 📅 2026-12-02 - Advanced Process Manager.
-* [nodemon](https://github.com/remy/nodemon) ⭐ 26,666 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-02 - Monitor for changes in your app and automatically restart the server.
-* [Phusion Passenger](https://github.com/phusion/passenger) ⭐ 5,091 | 🐛 232 | 🌐 C++ | 📅 2026-12-01 - Friendly process manager that integrates directly into Nginx.
-* [supervisor](https://github.com/petruisfan/node-supervisor) ⭐ 3,716 | 🐛 53 | 🌐 JavaScript | 📅 2019-09-13 - Restart scripts when they crash or restart when a `*.js` file changes.
-* [node-windows](https://github.com/coreybutler/node-windows) ⭐ 2,934 | 🐛 73 | 🌐 JavaScript | 📅 2024-10-01 - Run scripts as a native Windows service and log to the Event viewer.
-* [node-mac](https://github.com/coreybutler/node-mac) ⭐ 540 | 🐛 10 | 🌐 JavaScript | 📅 2024-05-16 - Run scripts as a native Mac daemon and log to the console app.
-* [node-linux](https://github.com/coreybutler/node-linux) ⭐ 424 | 🐛 17 | 🌐 JavaScript | 📅 2022-02-24 - Run scripts as native system service and log to syslog.
+* [PM2](https://github.com/Unitech/pm2) ⭐ 43,348 | 🐛 1,102 | 🌐 JavaScript | 📅 2026-12-04 - Advanced Process Manager.
+* [nodemon](https://github.com/remy/nodemon) ⭐ 26,650 | 🐛 15 | 🌐 HTML | 📅 2026-12-31 - Monitor for changes in your app and automatically restart the server.
+* [Phusion Passenger](https://github.com/phusion/passenger) ⭐ 5,098 | 🐛 220 | 🌐 C++ | 📅 2026-12-24 - Friendly process manager that integrates directly into Nginx.
+* [supervisor](https://github.com/petruisfan/node-supervisor) ⭐ 3,714 | 🐛 53 | 🌐 JavaScript | 📅 2019-09-13 - Restart scripts when they crash or restart when a `*.js` file changes.
+* [node-windows](https://github.com/coreybutler/node-windows) ⭐ 2,933 | 🐛 73 | 🌐 JavaScript | 📅 2024-10-01 - Run scripts as a native Windows service and log to the Event viewer.
+* [node-mac](https://github.com/coreybutler/node-mac) ⭐ 537 | 🐛 10 | 🌐 JavaScript | 📅 2024-05-16 - Run scripts as a native Mac daemon and log to the console app.
+* [node-linux](https://github.com/coreybutler/node-linux) ⭐ 423 | 🐛 17 | 🌐 JavaScript | 📅 2022-02-24 - Run scripts as native system service and log to syslog.
 
 ### Automation
 
-* [robotjs](https://github.com/octalmage/robotjs) ⭐ 12,791 | 🐛 7 | 🌐 C | 📅 2026-10-24 - Desktop Automation: control the mouse, keyboard and read the screen.
-* [nut.js](https://github.com/nut-tree/nut.js) ⭐ 2,859 | 🐛 43 | 🌐 TypeScript | 📅 2024-05-01 - Cross-platform native GUI automation / testing framework with image matching capabilities which integrates with Jest.
+* [robotjs](https://github.com/octalmage/robotjs) ⭐ 12,779 | 🐛 12 | 🌐 C | 📅 2026-12-23 - Desktop Automation: control the mouse, keyboard and read the screen.
+* [nut.js](https://github.com/nut-tree/nut.js) ⭐ 2,861 | 🐛 44 | 🌐 TypeScript | 📅 2024-05-01 - Cross-platform native GUI automation / testing framework with image matching capabilities which integrates with Jest.
 
 ### AST
 
-* [babel-parser](https://github.com/babel/babel/tree/master/packages/babel-parser) ⭐ 44,079 | 🐛 741 | 🌐 TypeScript | 📅 2026-12-02 - JavaScript parser used in Babel.
-* [Acorn](https://github.com/acornjs/acorn) ⭐ 11,487 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-09 - Tiny, fast JavaScript parser.
+* [babel-parser](https://github.com/babel/babel/tree/master/packages/babel-parser) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - JavaScript parser used in Babel.
+* [Acorn](https://github.com/acornjs/acorn) ⭐ 11,496 | 🐛 27 | 🌐 JavaScript | 📅 2026-12-28 - Tiny, fast JavaScript parser.
 
 ### Static site generators
 
-* [docsify](https://github.com/docsifyjs/docsify) ⭐ 31,621 | 🐛 89 | 🌐 JavaScript | 📅 2026-12-02 - Markdown documentation site generator with no statically built HTML files.
-* [DocPad](https://github.com/docpad/docpad) ⭐ 3,044 | 🐛 37 | 🌐 CoffeeScript | 📅 2024-02-11 - Static site generator with dynamic abilities and huge plugin ecosystem.
-* [Charge](https://github.com/brandonweiss/charge) ⭐ 428 | 🐛 41 | 🌐 JavaScript | 📅 2024-07-17 - Opinionated, zero-config static site generator using JSX and MDX.
+* [docsify](https://github.com/docsifyjs/docsify) ⭐ 31,627 | 🐛 115 | 🌐 JavaScript | 📅 2027-01-02 - Markdown documentation site generator with no statically built HTML files.
+* [DocPad](https://github.com/docpad/docpad) ⭐ 3,044 | 🐛 37 | 🌐 CoffeeScript | 📅 2026-12-22 - Static site generator with dynamic abilities and huge plugin ecosystem.
+* [Charge](https://github.com/brandonweiss/charge) ⭐ 427 | 🐛 41 | 🌐 JavaScript | 📅 2024-07-17 - Opinionated, zero-config static site generator using JSX and MDX.
 
 ### Content management systems
 
-* [Strapi](https://github.com/strapi/strapi) ⭐ 73,643 | 🐛 577 | 🌐 TypeScript | 📅 2026-12-02 - Content Management Framework (headless-CMS) to build powerful APIs.
-* [KeystoneJS](https://github.com/keystonejs/keystone) ⭐ 10,001 | 🐛 155 | 🌐 TypeScript | 📅 2026-12-03 - CMS and web application platform built on Express and MongoDB.
-* [AdminBro](https://github.com/SoftwareBrothers/adminjs) ⭐ 9,006 | 🐛 223 | 🌐 TypeScript | 📅 2025-07-15 - Auto-generated admin panel with CRUD for all your resources.
-* [ApostropheCMS](https://github.com/apostrophecms/apostrophe) ⭐ 4,680 | 🐛 48 | 🌐 JavaScript | 📅 2026-12-02 - Content management system with an emphasis on intuitive front end content editing and administration built on Express and MongoDB.
-* [Factor](https://github.com/FactorJS/factor) ⭐ 1,470 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-16 - Vue.js dashboard framework and headless CMS.
-* [Graphweaver](https://github.com/exogee-technology/graphweaver) ⭐ 557 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-08 - CMS and headless GraphQL API.
+* [Strapi](https://github.com/strapi/strapi) ⭐ 73,660 | 🐛 540 | 🌐 TypeScript | 📅 2027-01-01 - Content Management Framework (headless-CMS) to build powerful APIs.
+* [KeystoneJS](https://github.com/keystonejs/keystone) ⭐ 10,012 | 🐛 193 | 🌐 TypeScript | 📅 2026-12-10 - CMS and web application platform built on Express and MongoDB.
+* [AdminBro](https://github.com/SoftwareBrothers/adminjs) ⭐ 9,001 | 🐛 223 | 🌐 TypeScript | 📅 2025-07-15 - Auto-generated admin panel with CRUD for all your resources.
+* [ApostropheCMS](https://github.com/apostrophecms/apostrophe) ⭐ 4,689 | 🐛 54 | 🌐 JavaScript | 📅 2026-12-31 - Content management system with an emphasis on intuitive front end content editing and administration built on Express and MongoDB.
+* [Factor](https://github.com/FactorJS/factor) ⭐ 1,472 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-16 - Vue.js dashboard framework and headless CMS.
+* [Graphweaver](https://github.com/exogee-technology/graphweaver) ⭐ 556 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-22 - CMS and headless GraphQL API.
 
 ### Forum
 
-* [nodeBB](https://github.com/NodeBB/NodeBB) ⭐ 15,255 | 🐛 112 | 🌐 JavaScript | 📅 2026-12-02 - Forum platform for the modern web.
+* [nodeBB](https://github.com/NodeBB/NodeBB) ⭐ 15,269 | 🐛 117 | 🌐 JavaScript | 📅 2027-01-02 - Forum platform for the modern web.
 
 ### Blogging
 
-* [Ghost](https://github.com/TryGhost/Ghost) ⭐ 55,972 | 🐛 308 | 🌐 TypeScript | 📅 2026-12-03 - Simple, powerful publishing platform.
-* [Hexo](https://github.com/hexojs/hexo) ⭐ 41,789 | 🐛 89 | 🌐 TypeScript | 📅 2026-10-26 - Fast, simple and powerful blogging framework.
+* [Ghost](https://github.com/TryGhost/Ghost) ⭐ 56,124 | 🐛 425 | 🌐 TypeScript | 📅 2027-01-02 - Simple, powerful publishing platform.
+* [Hexo](https://github.com/hexojs/hexo) ⭐ 41,803 | 🐛 91 | 🌐 TypeScript | 📅 2026-12-29 - Fast, simple and powerful blogging framework.
 
 ### Weird
 
-* [cool-ascii-faces](https://github.com/maxogden/cool-ascii-faces) ⭐ 1,777 | 🐛 8 | 🌐 JavaScript | 📅 2017-05-07 - Get some cool ascii faces.
-* [cows](https://github.com/sindresorhus/cows) ⭐ 431 | 🐛 0 | 🌐 JavaScript | 📅 2024-07-26 - ASCII cows.
-* [superb](https://github.com/sindresorhus/superb) ⭐ 394 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-09 - Get superb like words.
-* [cat-names](https://github.com/sindresorhus/cat-names) ⭐ 277 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-30 - Get popular cat names.
+* [cool-ascii-faces](https://github.com/maxogden/cool-ascii-faces) ⭐ 1,773 | 🐛 8 | 🌐 JavaScript | 📅 2017-05-07 - Get some cool ascii faces.
+* [cows](https://github.com/sindresorhus/cows) ⭐ 430 | 🐛 0 | 🌐 JavaScript | 📅 2024-07-26 - ASCII cows.
+* [superb](https://github.com/sindresorhus/superb) ⭐ 393 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-09 - Get superb like words.
+* [cat-names](https://github.com/sindresorhus/cat-names) ⭐ 276 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-30 - Get popular cat names.
 * [cat-ascii-faces](https://github.com/melaniecebula/cat-ascii-faces) ⭐ 276 | 🐛 1 | 🌐 JavaScript | 📅 2015-05-04 - `₍˄·͈༝·͈˄₎◞ ̑̑ෆ⃛ (=ↀωↀ=)✧ (^･o･^)ﾉ”`.
-* [superheroes](https://github.com/sindresorhus/superheroes) ⭐ 233 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-30 - Get superhero names.
-* [dog-names](https://github.com/sindresorhus/dog-names) ⭐ 126 | 🐛 0 | 🌐 JavaScript | 📅 2025-03-24 - Get popular dog names.
-* [supervillains](https://github.com/sindresorhus/supervillains) ⭐ 118 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-30 - Get supervillain names.
-* [nerds](https://github.com/SkyHacks/nerds) ⭐ 106 | 🐛 1 | 🌐 JavaScript | 📅 2024-06-10 - Get data from nerdy topics like Harry Potter, Star Wars, and Pokémon.
+* [superheroes](https://github.com/sindresorhus/superheroes) ⭐ 232 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-30 - Get superhero names.
+* [dog-names](https://github.com/sindresorhus/dog-names) ⭐ 125 | 🐛 0 | 🌐 JavaScript | 📅 2025-03-24 - Get popular dog names.
+* [supervillains](https://github.com/sindresorhus/supervillains) ⭐ 117 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-30 - Get supervillain names.
+* [nerds](https://github.com/SkyHacks/nerds) ⭐ 105 | 🐛 1 | 🌐 JavaScript | 📅 2024-06-10 - Get data from nerdy topics like Harry Potter, Star Wars, and Pokémon.
 
 ### Serialization
 
-* [protobuf](https://github.com/protobufjs/protobuf.js) ⭐ 10,614 | 🐛 109 | 🌐 JavaScript | 📅 2026-12-01 - Implementation of Protocol Buffers.
+* [protobuf](https://github.com/protobufjs/protobuf.js) ⭐ 10,613 | 🐛 120 | 🌐 JavaScript | 📅 2026-12-29 - Implementation of Protocol Buffers.
 * [snappy](https://github.com/kesla/node-snappy) ⚠️ Archived - Native bindings for Google's Snappy compression library.
-* [compactr](https://github.com/compactr/compactr.js) ⭐ 108 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-03 - Implementation of the Compactr protocol.
+* [compactr](https://github.com/compactr/compactr.js) ⭐ 107 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-03 - Implementation of the Compactr protocol.
 
 ### Miscellaneous
 
-* [husky](https://github.com/typicode/husky) ⭐ 35,409 | 🐛 111 | 🌐 JavaScript | 📅 2026-03-19 - Create Git hook scripts.
-* [cheerio](https://github.com/cheeriojs/cheerio) ⭐ 30,563 | 🐛 77 | 🌐 TypeScript | 📅 2026-12-03 - Fast, flexible, and lean implementation of core jQuery designed specifically for the server.
-* [jsdom](https://github.com/jsdom/jsdom) ⭐ 21,770 | 🐛 241 | 🌐 JavaScript | 📅 2026-11-26 - JavaScript implementation of HTML and the DOM.
-* [dotenv](https://github.com/motdotla/dotenv) ⭐ 20,576 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-09 - Load environment variables from .env file.
-* [patch-package](https://github.com/ds300/patch-package) ⭐ 11,236 | 🐛 282 | 🌐 TypeScript | 📅 2025-09-30 - Make and preserve fixes to npm dependencies.
-* [execa](https://github.com/sindresorhus/execa) ⭐ 7,712 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-18 - Better `child_process`.
-* [ssh2](https://github.com/mscdex/ssh2) ⭐ 5,833 | 🐛 119 | 🌐 JavaScript | 📅 2026-11-29 - SSH2 client and server module.
+* [husky](https://github.com/typicode/husky) ⭐ 35,425 | 🐛 113 | 🌐 JavaScript | 📅 2026-03-19 - Create Git hook scripts.
+* [cheerio](https://github.com/cheeriojs/cheerio) ⭐ 30,575 | 🐛 87 | 🌐 TypeScript | 📅 2027-01-02 - Fast, flexible, and lean implementation of core jQuery designed specifically for the server.
+* [jsdom](https://github.com/jsdom/jsdom) ⭐ 21,794 | 🐛 199 | 🌐 JavaScript | 📅 2026-12-31 - JavaScript implementation of HTML and the DOM.
+* [dotenv](https://github.com/motdotla/dotenv) ⭐ 20,596 | 🐛 26 | 🌐 JavaScript | 📅 2026-11-09 - Load environment variables from .env file.
+* [patch-package](https://github.com/ds300/patch-package) ⭐ 11,237 | 🐛 282 | 🌐 TypeScript | 📅 2025-09-30 - Make and preserve fixes to npm dependencies.
+* [execa](https://github.com/sindresorhus/execa) ⭐ 7,736 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-18 - Better `child_process`.
+* [ssh2](https://github.com/mscdex/ssh2) ⭐ 5,839 | 🐛 81 | 🌐 JavaScript | 📅 2026-12-25 - SSH2 client and server module.
 * [nodegit](https://github.com/nodegit/nodegit) ⚠️ Archived - Native bindings to Git.
-* [editly](https://github.com/mifi/editly) ⭐ 5,666 | 🐛 81 | 🌐 TypeScript | 📅 2025-05-12 - Declarative video editing API.
-* [semver](https://github.com/npm/node-semver) ⭐ 5,484 | 🐛 93 | 🌐 JavaScript | 📅 2026-11-05 - Semantic version parser.
-* [opencv](https://github.com/peterbraden/node-opencv) ⭐ 4,382 | 🐛 128 | 🌐 C++ | 📅 2024-07-09 - Bindings for OpenCV. The defacto computer vision library.
-* [file-type](https://github.com/sindresorhus/file-type) ⭐ 4,348 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-14 - Detect the file type of a Buffer.
-* [open](https://github.com/sindresorhus/open) ⭐ 3,526 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-14 - Opens stuff like websites, files, executables.
-* [webworker-threads](https://github.com/audreyt/node-webworker-threads) ⭐ 2,273 | 🐛 69 | 🌐 C++ | 📅 2021-09-14 - Lightweight Web Worker API implementation with native threads.
-* [Bottleneck](https://github.com/SGrondin/bottleneck) ⭐ 2,010 | 🐛 89 | 🌐 JavaScript | 📅 2024-01-23 - Rate limiter that makes throttling easy.
-* [clipboardy](https://github.com/sindresorhus/clipboardy) ⭐ 1,981 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-23 - Access the system clipboard (copy/paste).
-* [@sindresorhus/is](https://github.com/sindresorhus/is) ⭐ 1,803 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-18 - Type check values.
-* [mem](https://github.com/sindresorhus/mem) ⭐ 1,170 | 🐛 4 | 🌐 TypeScript | 📅 2026-09-18 - Memoize functions - an optimization technique used to speed up consecutive function calls by caching the result of calls with identical input.
-* [node-pre-gyp](https://github.com/mapbox/node-pre-gyp) ⭐ 1,157 | 🐛 208 | 🌐 JavaScript | 📅 2026-12-01 - Makes it easy to publish and install Node.js C++ addons from binaries.
+* [editly](https://github.com/mifi/editly) ⭐ 5,695 | 🐛 82 | 🌐 TypeScript | 📅 2025-05-12 - Declarative video editing API.
+* [semver](https://github.com/npm/node-semver) ⭐ 5,493 | 🐛 118 | 🌐 JavaScript | 📅 2026-12-18 - Semantic version parser.
+* [opencv](https://github.com/peterbraden/node-opencv) ⭐ 4,378 | 🐛 128 | 🌐 C++ | 📅 2024-07-09 - Bindings for OpenCV. The defacto computer vision library.
+* [file-type](https://github.com/sindresorhus/file-type) ⭐ 4,347 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-31 - Detect the file type of a Buffer.
+* [open](https://github.com/sindresorhus/open) ⭐ 3,532 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-14 - Opens stuff like websites, files, executables.
+* [webworker-threads](https://github.com/audreyt/node-webworker-threads) ⭐ 2,271 | 🐛 69 | 🌐 C++ | 📅 2021-09-14 - Lightweight Web Worker API implementation with native threads.
+* [Bottleneck](https://github.com/SGrondin/bottleneck) ⭐ 2,007 | 🐛 90 | 🌐 JavaScript | 📅 2024-01-23 - Rate limiter that makes throttling easy.
+* [clipboardy](https://github.com/sindresorhus/clipboardy) ⭐ 1,979 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-23 - Access the system clipboard (copy/paste).
+* [@sindresorhus/is](https://github.com/sindresorhus/is) ⭐ 1,805 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-24 - Type check values.
+* [mem](https://github.com/sindresorhus/mem) ⭐ 1,169 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-23 - Memoize functions - an optimization technique used to speed up consecutive function calls by caching the result of calls with identical input.
+* [node-pre-gyp](https://github.com/mapbox/node-pre-gyp) ⭐ 1,157 | 🐛 198 | 🌐 JavaScript | 📅 2027-01-01 - Makes it easy to publish and install Node.js C++ addons from binaries.
 * [hasha](https://github.com/sindresorhus/hasha) ⭐ 953 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-21 - Hashing made simple. Get the hash of a buffer/string/stream/file.
 * [dot-prop](https://github.com/sindresorhus/dot-prop) ⭐ 867 | 🐛 6 | 🌐 JavaScript | 📅 2026-07-21 - Get a property from a nested object using a dot path.
-* [basic-ftp](https://github.com/patrickjuchli/basic-ftp) ⭐ 738 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-04 - FTP/FTPS client.
-* [wild-wild-path](https://github.com/ehmicky/wild-wild-path) ⭐ 727 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-13 - Object property paths with wildcards and regexes.
-* [cashify](https://github.com/xxczaki/cashify) ⭐ 407 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-02 - Currency conversion.
-* [node-video-lib](https://github.com/gkozlenko/node-video-lib) ⭐ 370 | 🐛 4 | 🌐 JavaScript | 📅 2026-03-17 - Pure JavaScript library for working with MP4 and FLV video files and creating MPEG-TS chunks for HLS streaming.
-* [uint8array-extras](https://github.com/sindresorhus/uint8array-extras) ⭐ 285 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-26 - Useful utilities for working with Uint8Array and Buffer.
-* [os-locale](https://github.com/sindresorhus/os-locale) ⭐ 231 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Get the system locale.
-* [onetime](https://github.com/sindresorhus/onetime) ⭐ 167 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Only run a function once.
-* [strip-bom](https://github.com/sindresorhus/strip-bom) ⭐ 116 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Strip UTF-8 byte order mark (BOM) from a string/buffer/stream.
-* [genepi](https://github.com/Geode-solutions/genepi) ⭐ 83 | 🐛 11 | 🌐 C++ | 📅 2026-11-16 - Automatically generate a native Node.js addon from C++ code.
-* [adit](https://github.com/markelog/adit) ⭐ 57 | 🐛 1 | 🌐 JavaScript | 📅 2017-03-05 - SSH tunneling made simple.
-* [env-dot-prop](https://github.com/simonepri/env-dot-prop) ⭐ 32 | 🐛 3 | 🌐 JavaScript | 📅 2021-07-19 - Get, set, or delete nested properties of process.env using a dot path.
+* [basic-ftp](https://github.com/patrickjuchli/basic-ftp) ⭐ 738 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-30 - FTP/FTPS client.
+* [wild-wild-path](https://github.com/ehmicky/wild-wild-path) ⭐ 726 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-31 - Object property paths with wildcards and regexes.
+* [cashify](https://github.com/xxczaki/cashify) ⭐ 407 | 🐛 15 | 🌐 TypeScript | 📅 2027-01-02 - Currency conversion.
+* [node-video-lib](https://github.com/gkozlenko/node-video-lib) ⭐ 369 | 🐛 4 | 🌐 JavaScript | 📅 2026-03-17 - Pure JavaScript library for working with MP4 and FLV video files and creating MPEG-TS chunks for HLS streaming.
+* [uint8array-extras](https://github.com/sindresorhus/uint8array-extras) ⭐ 286 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-26 - Useful utilities for working with Uint8Array and Buffer.
+* [os-locale](https://github.com/sindresorhus/os-locale) ⭐ 229 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Get the system locale.
+* [onetime](https://github.com/sindresorhus/onetime) ⭐ 166 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Only run a function once.
+* [strip-bom](https://github.com/sindresorhus/strip-bom) ⭐ 113 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Strip UTF-8 byte order mark (BOM) from a string/buffer/stream.
+* [genepi](https://github.com/Geode-solutions/genepi) ⭐ 82 | 🐛 11 | 🌐 C++ | 📅 2026-11-16 - Automatically generate a native Node.js addon from C++ code.
+* [adit](https://github.com/markelog/adit) ⭐ 56 | 🐛 1 | 🌐 JavaScript | 📅 2017-03-05 - SSH tunneling made simple.
+* [env-dot-prop](https://github.com/simonepri/env-dot-prop) ⭐ 31 | 🐛 3 | 🌐 JavaScript | 📅 2021-07-19 - Get, set, or delete nested properties of process.env using a dot path.
 * [json-strictify](https://github.com/pigulla/json-strictify) ⚠️ Archived - Safely serialize a value to JSON without data loss or going into an infinite loop.
 
 ## Package Manager
@@ -803,12 +803,12 @@
 
 ### Tutorials
 
-* [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices) ⭐ 105,793 | 🐛 139 | 🌐 Dockerfile | 📅 2026-06-15 - Summary and curation of the top-ranked content on Node.js best practices, available in multiple languages.
-* [The Art of Node](https://github.com/maxogden/art-of-node/#the-art-of-node) ⭐ 9,855 | 🐛 15 | 🌐 JavaScript | 📅 2020-08-03 - An introduction to Node.js.
-* [module-best-practices](https://github.com/mattdesl/module-best-practices) ⭐ 1,541 | 🐛 7 | 🌐 JavaScript | 📅 2018-03-30 - Some good practices when writing new npm modules.
-* [You Don't Know Node.js](https://github.com/azat-co/you-dont-know-node) ⭐ 1,539 | 🐛 1 | 🌐 Python | 📅 2018-11-27 - Introduction to Node.js core features and asynchronous JavaScript.
-* [The Node Way](https://github.com/FredKSchott/the-node-way) ⭐ 1,490 | 🐛 0 | 🌐 JavaScript | 📅 2016-01-19 - An entire philosophy of Node.js best practices and guiding principles exists for writing maintainable modules, scalable applications, and code that is actually pleasant to read.
-* [Portable Node.js guide](https://github.com/ehmicky/cross-platform-node-guide) ⭐ 1,419 | 🐛 0 | 🌐 JavaScript | 📅 2025-05-25 - Practical guide on how to write portable/cross-platform Node.js code.
+* [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices) ⭐ 105,832 | 🐛 144 | 🌐 Dockerfile | 📅 2026-06-15 - Summary and curation of the top-ranked content on Node.js best practices, available in multiple languages.
+* [The Art of Node](https://github.com/maxogden/art-of-node/#the-art-of-node) ⭐ 9,847 | 🐛 15 | 🌐 JavaScript | 📅 2020-08-03 - An introduction to Node.js.
+* [module-best-practices](https://github.com/mattdesl/module-best-practices) ⭐ 1,538 | 🐛 7 | 🌐 JavaScript | 📅 2018-03-30 - Some good practices when writing new npm modules.
+* [You Don't Know Node.js](https://github.com/azat-co/you-dont-know-node) ⭐ 1,536 | 🐛 1 | 🌐 Python | 📅 2018-11-27 - Introduction to Node.js core features and asynchronous JavaScript.
+* [The Node Way](https://github.com/FredKSchott/the-node-way) ⭐ 1,486 | 🐛 0 | 🌐 JavaScript | 📅 2016-01-19 - An entire philosophy of Node.js best practices and guiding principles exists for writing maintainable modules, scalable applications, and code that is actually pleasant to read.
+* [Portable Node.js guide](https://github.com/ehmicky/cross-platform-node-guide) ⭐ 1,418 | 🐛 0 | 🌐 JavaScript | 📅 2025-05-25 - Practical guide on how to write portable/cross-platform Node.js code.
 * [Nodeschool](https://github.com/nodeschool) - Learn Node.js with interactive lessons.
 * [Build a real web app with no frameworks](https://frameworkless.js.org/course) - A set of video tutorials/livestreams to help you build and deploy a real, live web app using a handful of simple libraries and the core Node.js modules.
 
@@ -878,13 +878,13 @@
 
 ### Cheatsheets
 
-* [Express.js](https://github.com/azat-co/cheatsheets/tree/master/express4) ⭐ 1,352 | 🐛 0 | 🌐 HTML | 📅 2024-01-10
+* [Express.js](https://github.com/azat-co/cheatsheets/tree/master/express4) ⭐ 1,351 | 🐛 0 | 🌐 HTML | 📅 2024-01-10
 * [Strong Node.js](https://github.com/jesusprubio/strong-node) ⚠️ Archived - Checklist for source code security analysis of a Node.js web service.
 * [Stream FAQs](https://github.com/stephenplusplus/stream-faqs) ⭐ 192 | 🐛 2 | 🌐 JavaScript | 📅 2015-09-27 - Answering common questions about streams, covering pagination, events, and more.
 
 ### Tools
 
-* [Amplication](https://github.com/amplication/amplication) ⭐ 16,004 | 🐛 666 | 🌐 TypeScript | 📅 2026-06-30 - Auto-generates fully functional apps.
+* [Amplication](https://github.com/amplication/amplication) ⭐ 16,002 | 🐛 666 | 🌐 TypeScript | 📅 2026-06-30 - Auto-generates fully functional apps.
 * [OctoLinker](https://chrome.google.com/webstore/detail/octolinker/jlmafbaeoofdegohdhinkhilhclaklkp) - Chrome extension that linkifies dependencies in package.json, .js, .jsx, .coffee and .md files on GitHub.
 * [npm-hub](https://chrome.google.com/webstore/detail/npmhub/kbbbjimdjbjclaebffknlabpogocablj) - Chrome extension to display npm dependencies at the bottom of a repo's readme.
 * [RunKit](https://runkit.com) - Embed a Node.js environment on any website.
@@ -904,18 +904,18 @@
 ### Miscellaneous
 
 * [Microsoft Node.js Guidelines](https://github.com/Microsoft/nodejs-guidelines) ⚠️ Archived - Tips, tricks, and resources for working with Node.js on Microsoft platforms.
-* [v8-perf](https://github.com/thlorenz/v8-perf) ⭐ 2,280 | 🐛 4 | 🌐 JavaScript | 📅 2022-11-07 - Notes and resources related to V8 and thus Node.js performance.
-* [node-module-boilerplate](https://github.com/sindresorhus/node-module-boilerplate) ⭐ 744 | 🐛 1 | 🌐 JavaScript | 📅 2024-08-24 - Boilerplate to kickstart creating a node module.
+* [v8-perf](https://github.com/thlorenz/v8-perf) ⭐ 2,277 | 🐛 4 | 🌐 JavaScript | 📅 2022-11-07 - Notes and resources related to V8 and thus Node.js performance.
+* [node-module-boilerplate](https://github.com/sindresorhus/node-module-boilerplate) ⭐ 743 | 🐛 1 | 🌐 JavaScript | 📅 2024-08-24 - Boilerplate to kickstart creating a node module.
 * [generator-nm](https://github.com/sindresorhus/generator-nm) ⚠️ Archived - Scaffold out a node module.
-* [Module Requests & Ideas](https://github.com/sindresorhus/project-ideas) ⭐ 534 | 🐛 68 | 📅 2021-01-24 - Request a JavaScript module you wish existed or get ideas for modules.
-* [modern-node](https://github.com/sheerun/modern-node) ⭐ 243 | 🐛 20 | 🌐 JavaScript | 📅 2023-01-06 - Toolkit for creating node modules with Jest, Prettier, ESLint, and Standard.
+* [Module Requests & Ideas](https://github.com/sindresorhus/project-ideas) ⭐ 533 | 🐛 68 | 📅 2021-01-24 - Request a JavaScript module you wish existed or get ideas for modules.
+* [modern-node](https://github.com/sheerun/modern-node) ⭐ 241 | 🐛 20 | 🌐 JavaScript | 📅 2023-01-06 - Toolkit for creating node modules with Jest, Prettier, ESLint, and Standard.
 * [nodebots](https://nodebots.io) - Robots powered by JavaScript.
 
 ## Related lists
 
 * [awesome-npm](https://github.com/sindresorhus/awesome-npm) ⭐ 4,763 | 🐛 1 | 📅 2026-04-20 - Resources and tips for using npm.
-* [awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs) ⭐ 1,214 | 🐛 1 | 📅 2026-09-18 - Resources for writing and testing cross-platform code.
+* [awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs) ⭐ 1,212 | 🐛 2 | 📅 2026-09-18 - Resources for writing and testing cross-platform code.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
